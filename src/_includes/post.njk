@@ -1,0 +1,38 @@
+---
+layout: base.njk
+---
+{% import "forms.njk" as forms %}
+{%- set bylineDate = page.date %}
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/blog/">Blog</a> · {{ category }}</p>
+    <h1>{{ title }}</h1>
+    {% include "byline.njk" %}
+    {% if answer %}<p class="answer">{{ answer }}</p>{% endif %}
+  </div>
+</section>
+<section class="section">
+  <div class="wrap two-col">
+    <article class="prose post-body">
+      {% if image %}<img class="post-hero" src="{{ image }}" alt="{{ imageAlt or title }}" loading="lazy">{% endif %}
+      {{ content | safe }}
+      <div class="post-cta">
+        <p class="card-head">Thinking about selling in the Upstate?</p>
+        <p>Get a real price from recent sales near you, not an online estimate. <a href="/home-value/">Request a home value review</a> or call <a href="tel:{{ site.phoneHref }}">{{ site.phone }}</a>.</p>
+      </div>
+      {% set related = collections.posts | reject("equalto", null) %}
+      {% if collections.posts.length > 1 %}
+      <h2>More questions, answered</h2>
+      <ul class="related-posts">
+        {% for p in collections.posts %}{% if p.url != page.url and loop.index0 < 4 %}<li><a href="{{ p.url }}">{{ p.data.title }}</a></li>{% endif %}{% endfor %}
+      </ul>
+      {% endif %}
+      <p class="post-links">Keep reading: <a href="/sell/">How I sell a home</a> · <a href="/seller-situations/">Seller situations</a> · <a href="/areas/">Areas I serve</a></p>
+    </article>
+    <aside class="side-card sticky">
+      <p class="card-head">Get new posts by email</p>
+      {{ forms.signup() }}
+      <p class="side-note">Prefer to talk? <a href="/contact/">Contact Rupesh</a></p>
+    </aside>
+  </div>
+</section>

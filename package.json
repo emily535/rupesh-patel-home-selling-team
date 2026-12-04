@@ -1,0 +1,14 @@
+{
+  "name": "rupesh-patel-home-selling-team",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Realtor Authority Website for Rupesh Patel Home Selling Team | eXp Realty. Built by Oak & Algorithm.",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0"
+  }
+}

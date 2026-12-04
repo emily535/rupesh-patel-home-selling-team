@@ -1,0 +1,155 @@
+---
+layout: "base.njk"
+permalink: "/tools/"
+metaTitle: "Seller and Buyer Tools | Net Proceeds and Payment Calculators | Spartanburg SC"
+metaDescription: "Estimate seller net proceeds with South Carolina closing costs, calculate a monthly payment, plan home prep, and find landmarks near Upstate towns."
+bodyClass: ""
+---
+{% raw %}
+    <section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Tools</p>
+    <h1>What can I figure out on my own before I sell or buy in the Upstate?</h1>
+    <div class="byline">
+  <img src="/assets/img/rupesh-patel-avatar.jpg" alt="Rupesh Patel" width="48" height="48" loading="eager">
+  <div>
+    <p class="byline-name">Rupesh Patel</p>
+    <p class="byline-meta">Lead agent, Rupesh Patel Home Selling Team | eXp Realty · 17+ years in the Upstate · 6-time eXp ICON Agent · Updated November 2026 · <a href="/about/">Bio</a></p>
+  </div>
+</div>
+
+    <p class="answer">Run the numbers without giving your email. Each tool gives you an estimate, and each one ends with a way to get a real answer for your house.</p>
+    <nav class="tool-nav" aria-label="Tools">
+      <a href="#net-proceeds">Seller Net Proceeds</a><a href="#prep">Prep Planner</a><a href="#payment">Payment and Affordability</a><a href="#matcher">Neighborhood Matcher</a><a href="#schools">School Search</a><a href="#landmarks">Community Landmarks</a>
+    </nav>
+  </div>
+</section>
+
+<section class="section tool" id="net-proceeds">
+  <div class="wrap two-col">
+    <div>
+      <h2>How much will I walk away with when I sell?</h2>
+      <p>Enter your expected sale price and payoff. South Carolina's deed recording fee ($1.85 per $500 of the sale price) is calculated for you.</p>
+      <form class="calc" data-calc="net">
+        <label>Expected sale price ($)<input name="price" type="number" min="0" step="1000" value="300000"></label>
+        <label>Mortgage payoff ($)<input name="payoff" type="number" min="0" step="1000" value="0"></label>
+        <label>Agent compensation (% of price)<input name="comp" type="number" min="0" max="10" step="0.1" value="0"><small>Compensation is negotiated. Enter the rate you've agreed to.</small></label>
+        <label>Closing attorney ($)<input name="attorney" type="number" min="0" step="50" value="500"><small>Often about $400 to $600.</small></label>
+        <label>Credits to the buyer ($)<input name="credits" type="number" min="0" step="100" value="0"></label>
+        <label>Tax prorations, HOA or POA, payoff and wire fees ($)<input name="other" type="number" min="0" step="50" value="0"></label>
+      </form>
+    </div>
+    <div class="result-card" aria-live="polite">
+      <p class="card-head">Estimated net to you</p>
+      <p class="big" data-out="net-total">$0</p>
+      <dl class="breakdown">
+        <dt>SC deed recording fee</dt><dd data-out="net-deed">$0</dd>
+        <dt>Agent compensation</dt><dd data-out="net-comp">$0</dd>
+        <dt>Total costs</dt><dd data-out="net-costs">$0</dd>
+      </dl>
+      <p class="fine">Estimate only. Actual costs depend on your contract, loan payoff and closing statement. Your closing attorney provides final figures.</p>
+      <a class="btn" href="/home-value/">Get a real valuation for this address</a>
+    </div>
+  </div>
+</section>
+
+<section class="section tool alt" id="prep">
+  <div class="wrap two-col">
+    <div>
+      <h2>Which projects should I do before I list?</h2>
+      <p>Check the projects you're considering and enter a rough cost for each. You'll see your total, and I'll tell you which ones are worth it for your price range.</p>
+      <form class="calc" data-calc="prep">
+        <label class="check"><input type="checkbox" name="p-paint"> Interior paint <input name="c-paint" type="number" min="0" step="100" placeholder="Cost"></label>
+        <label class="check"><input type="checkbox" name="p-land"> Landscaping and curb appeal <input name="c-land" type="number" min="0" step="100" placeholder="Cost"></label>
+        <label class="check"><input type="checkbox" name="p-repair"> Repairs from a pre-listing inspection <input name="c-repair" type="number" min="0" step="100" placeholder="Cost"></label>
+        <label class="check"><input type="checkbox" name="p-floor"> Flooring <input name="c-floor" type="number" min="0" step="100" placeholder="Cost"></label>
+        <label class="check"><input type="checkbox" name="p-clean"> Deep clean and decluttering <input name="c-clean" type="number" min="0" step="50" placeholder="Cost"></label>
+      </form>
+    </div>
+    <div class="result-card" aria-live="polite">
+      <p class="card-head">Planned prep spend</p>
+      <p class="big" data-out="prep-total">$0</p>
+      <p class="fine">Whether a project pays you back depends on your home, your street and your price range. Ask before you spend.</p>
+      <a class="btn" href="/contact/">Ask Rupesh which projects are worth it</a>
+    </div>
+  </div>
+</section>
+
+<section class="section tool" id="payment">
+  <div class="wrap two-col">
+    <div>
+      <h2>What would my monthly payment be?</h2>
+      <form class="calc" data-calc="payment">
+        <label>Home price ($)<input name="price" type="number" min="0" step="1000" value="300000"></label>
+        <label>Down payment (%)<input name="down" type="number" min="0" max="100" step="0.5" value="10"></label>
+        <label>Interest rate (%)<input name="rate" type="number" min="0" max="20" step="0.125" value=""><small>Enter the rate from your lender's quote.</small></label>
+        <label>Loan term (years)<select name="term"><option value="30">30</option><option value="20">20</option><option value="15">15</option></select></label>
+        <label>Annual property tax ($)<input name="tax" type="number" min="0" step="50" value="0"><small>Check the county's records for the home you're considering.</small></label>
+        <label>Annual homeowners insurance ($)<input name="ins" type="number" min="0" step="50" value="0"></label>
+        <label>Monthly HOA ($)<input name="hoa" type="number" min="0" step="10" value="0"></label>
+      </form>
+    </div>
+    <div class="result-card" aria-live="polite">
+      <p class="card-head">Estimated monthly payment</p>
+      <p class="big" data-out="pay-total">$0</p>
+      <dl class="breakdown">
+        <dt>Principal and interest</dt><dd data-out="pay-pi">$0</dd>
+        <dt>Taxes, insurance and HOA</dt><dd data-out="pay-tih">$0</dd>
+        <dt>Loan amount</dt><dd data-out="pay-loan">$0</dd>
+      </dl>
+      <p class="fine">Estimate only, not a loan offer. Mortgage insurance and other costs may apply. A licensed lender provides your actual terms.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section tool alt" id="matcher">
+  <div class="wrap two-col">
+    <div>
+      <h2>Which Upstate town fits what I want?</h2>
+      <p>Answer six questions and I'll reply personally with the towns I'd look at first and the honest tradeoffs.</p>
+    </div>
+    <form action='/thank-you/' class='lead-form' method='POST' name='neighborhood-match' data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="neighborhood-match">
+      <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <label>Where do you commute to?<input name="commute"></label>
+      <label>Price range<select name="price"><option>Under $250K</option><option>$250K to $350K</option><option>$350K to $500K</option><option>$500K+</option></select></label>
+      <label>Lot size<select name="lot"><option>Small yard is fine</option><option>A good-sized yard</option><option>An acre or more</option></select></label>
+      <label>Setting<select name="setting"><option>In town</option><option>Suburban</option><option>Rural</option></select></label>
+      <label>New or established?<select name="age"><option>New construction</option><option>Established home</option><option>Either</option></select></label>
+      <label>Anything else that matters to you?<textarea name="priorities" rows="2"></textarea></label>
+      <div class="row"><label>Name<input name="name" required></label><label>Email<input name="email" type="email" required></label></div>
+      <button class="btn" type="submit">Send my answers</button>
+    </form>
+  </div>
+</section>
+
+<section class="section tool" id="schools">
+  <div class="wrap two-col">
+    <div>
+      <h2>Looking for specific schools?</h2>
+      <p>Tell me the schools, district or grade levels you care about. I'll reply with homes and areas to look at and point you to official school sources.</p>
+    </div>
+    <form action='/thank-you/' class='lead-form' method='POST' name='school-search' data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="school-search">
+      <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <label>Schools or district you're interested in<input name="schools"></label>
+      <label>Grade levels<input name="grades"></label>
+      <div class="row"><label>Name<input name="name" required></label><label>Email<input name="email" type="email" required></label></div>
+      <button class="btn" type="submit">Send to Rupesh</button>
+    </form>
+  </div>
+</section>
+
+<section class="section tool alt" id="landmarks">
+  <div class="wrap">
+    <h2>What's near a town I'm considering?</h2>
+    <p>Pick a town and a category to open the results in Google Maps.</p>
+    <form class="calc inline" data-calc="landmarks">
+      <label>Town<select name="town"><option>Spartanburg</option><option>Boiling Springs</option><option>Inman</option><option>Moore</option><option>Greenville</option><option>Duncan</option><option>Roebuck</option></select></label>
+      <label>Category<select name="cat"><option>parks</option><option>grocery stores</option><option>hospitals</option><option>pharmacies</option><option>restaurants</option><option>places of worship</option><option>gyms</option></select></label>
+      <a class="btn" data-out="landmarks-link" href="#" target="_blank" rel="noopener">Open in Google Maps</a>
+    </form>
+  </div>
+</section>
+
+  {% endraw %}

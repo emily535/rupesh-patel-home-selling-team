@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- set pageTitle = metaTitle or title %}
+  <title>{{ pageTitle }}</title>
+  <meta name="description" content="{{ metaDescription or description }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  {% if site.staging %}<meta name="robots" content="noindex, nofollow">{% endif %}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.shortName }}">
+  <meta property="og:title" content="{{ pageTitle }}">
+  <meta property="og:description" content="{{ metaDescription or description }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:image" content="{{ site.url }}/assets/img/{{ ogImage or 'og-default.jpg' }}">
+  <link rel="icon" type="image/png" href="/assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  {% if preloadHero %}<link rel="preload" as="image" href="/assets/img/hero-1.jpg" media="(min-width: 901px)"><link rel="preload" as="image" href="/assets/img/hero-1-sm.jpg" media="(max-width: 900px)">{% endif %}
+  {% if bodyClass == "home" %}<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Cinzel:wght@500;600&family=Montserrat:wght@500;600&display=swap">{% endif %}
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": {{ site.name | json | safe }},
+    "url": "{{ site.url }}",
+    "telephone": "{{ site.phoneHref }}",
+    "address": { "@type": "PostalAddress", "streetAddress": "{{ site.address.street }}", "addressLocality": "{{ site.address.city }}", "addressRegion": "{{ site.address.state }}", "postalCode": "{{ site.address.zip }}", "addressCountry": "US" },
+    "openingHours": "Mo-Su 00:00-23:59",
+    "areaServed": {{ site.serviceAreas | json | safe }},
+    "parentOrganization": { "@type": "Organization", "name": "eXp Realty", "url": "https://exprealty.com" },
+    "logo": "{{ site.url }}/assets/img/logo-horizontal.png",
+    "image": "{{ site.url }}/assets/img/rupesh-patel-studio.jpg"
+  }
+  </script>
+  {{ pageHeads[page.url] | safe }}
+  {% if headExtra %}{{ headExtra | safe }}{% endif %}
+</head>
+<body class="{{ bodyClass }}">
+  {% if site.staging %}<div class="staging-bar">Draft for Rupesh's review. Not public yet.</div>{% endif %}
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">
+        <img class="logo-dark" src="/assets/img/logo-horizontal.png" alt="Rupesh Patel Home Selling Team" width="900" height="189">
+        <img class="logo-light" src="/assets/img/logo-horizontal-light.png" alt="" aria-hidden="true" width="900" height="189">
+      </a>
+      <div class="header-right">
+        <nav class="primary-nav" aria-label="Primary">
+          {% for item in site.primaryNav %}<a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}
+        </nav>
+        <a class="btn btn-small header-call" href="tel:{{ site.phoneHref }}"><span class="call-long">Call {{ site.phone }}</span><span class="call-short">Call</span></a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
+          <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+    <div id="site-menu" class="site-menu" hidden>
+      <div class="wrap menu-grid">
+        {% for group in site.menu %}
+        <div class="menu-group">
+          <p class="menu-head">{{ group.heading }}</p>
+          {% for item in group.links %}<a href="{{ item.url }}"{% if item.external %} target="_blank" rel="noopener"{% endif %}{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}{% if item.external %} ↗{% endif %}</a>{% endfor %}
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+{{ content | safe }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <img class="footer-logo" src="/assets/img/logo-exp-light.png" alt="Rupesh Patel Home Selling Team, eXp Realty" width="900" height="261" loading="lazy">
+        <p>{{ site.address.street }}<br>{{ site.address.city }}, {{ site.address.state }} {{ site.address.zip }}</p>
+        <p><a href="tel:{{ site.phoneHref }}">{{ site.phone }}</a></p>
+        <p>Serving {{ site.serviceAreas | join(", ") }}.</p>
+      </div>
+      <div>
+        <p class="footer-head">Selling</p>
+        <a href="/sell/">Sell Your Home</a>
+        <a href="/home-value/">What's My Home Worth?</a>
+        <a href="/seller-situations/">Seller Situations</a>
+        <a href="/tools/">Seller and Buyer Tools</a>
+        <a href="/relocation/">Relocating to the Upstate</a>
+      </div>
+      <div>
+        <p class="footer-head">Areas</p>
+        <a href="/areas/spartanburg/">Spartanburg</a>
+        <a href="/areas/boiling-springs/">Boiling Springs</a>
+        <a href="/areas/inman/">Inman</a>
+        <a href="/areas/moore/">Moore</a>
+        <a href="/areas/greenville/">Greenville</a>
+      </div>
+      <div>
+        <p class="footer-head">Company</p>
+        <a href="/about/">About Rupesh and the Team</a>
+        <a href="/reviews-results/">Reviews and Results</a>
+        <a href="/blog/">Blog</a>
+        <a href="/contact/">Contact</a>
+      </div>
+    </div>
+    <div class="wrap footer-legal">
+      <p>{{ site.brokerageCompliance }} <a href="{{ site.brokerageUrl }}" target="_blank" rel="noopener">eXp Realty</a> · {{ site.agent }}, {{ site.licenses }}</p>
+      <p>Equal Housing Opportunity. <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Use</a></p>
+      <p>© {{ build.year }} {{ site.shortName }}. Website by <a href="https://www.oakandalgorithm.com">Oak &amp; Algorithm</a>.</p>
+    </div>
+  </footer>
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+# Blog editor for Rupesh and his team (Decap CMS).
+# Login: "Login with GitHub". Each editor needs a GitHub account with access to this repo.
+# Every Publish saves the post to the repo and Netlify rebuilds the site (about 1 minute).
+backend:
+  name: github
+  repo: emily535/rupesh-patel-home-selling-team
+  branch: main
+  base_url: https://api.netlify.com
+  site_domain: rupesh-patel-home-selling-team.netlify.app
+
+site_url: https://rupesh-patel-home-selling-team.netlify.app
+display_url: https://rupesh-patel-home-selling-team.netlify.app
+logo_url: /assets/img/logo-horizontal.png
+media_folder: "src/assets/uploads"
+public_folder: "/assets/uploads"
+
+collections:
+  - name: "posts"
+    label: "Blog Posts"
+    label_singular: "Blog Post"
+    description: "Every post answers ONE real question a Spartanburg or Upstate seller or buyer asks. Put the question in the title."
+    folder: "src/blog/posts"
+    extension: "md"
+    create: true
+    slug: "{{slug}}"
+    preview_path: "blog/{{slug}}/"
+    sortable_fields: ["date", "title", "category"]
+    summary: "{{title}} · {{date | date('MMM D, YYYY')}}{{draft | ternary(' · DRAFT', '')}}"
+    fields:
+      - { label: "Title (the question, word for word, e.g. 'How much does it cost to sell a house in Spartanburg County?')", name: "title", widget: "string" }
+      - { label: "Publish date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "MMM D, YYYY", time_format: false }
+      - { label: "Category", name: "category", widget: "select", options: ["Selling", "Seller Situations", "Upstate Areas", "Land", "Buying and Relocation"] }
+      - { label: "Short answer (40 to 60 words. Answer the question directly. Shown in the gold box at the top.)", name: "answer", widget: "text" }
+      - { label: "Card description (1 sentence for the blog page)", name: "description", widget: "string" }
+      - { label: "Featured image (optional, landscape)", name: "image", widget: "image", required: false }
+      - { label: "Image description (for accessibility and Google)", name: "imageAlt", widget: "string", required: false }
+      - { label: "Body (use H2 headings written as questions; open each section with a 1 to 2 sentence answer)", name: "body", widget: "markdown" }
+      - label: "Google settings"
+        name: "seo"
+        widget: "object"
+        collapsed: true
+        required: false
+        fields:
+          - { label: "Meta title (under 60 characters; leave blank to use the title)", name: "metaTitle", widget: "string", required: false }
+          - { label: "Meta description (under 155 characters; leave blank to use the short answer)", name: "metaDescription", widget: "string", required: false }
+      - { label: "Draft (check to hide this post from the site)", name: "draft", widget: "boolean", default: false, required: false }

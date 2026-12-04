@@ -1,0 +1,288 @@
+{
+  "name": "Rupesh Patel Home Selling Team | eXp Realty",
+  "shortName": "Rupesh Patel Home Selling Team",
+  "agent": "Rupesh Patel",
+  "brokerage": "eXp Realty",
+  "url": "https://rupeshpatelhomesellingteam.com",
+  "phone": "(864) 571-9092",
+  "phoneHref": "+18645719092",
+  "email": "rupesh@therp3group.com",
+  "address": {
+    "street": "101 W St John St, Suite 102",
+    "city": "Spartanburg",
+    "state": "SC",
+    "zip": "29306"
+  },
+  "hours": "Open 24 hours, 7 days a week",
+  "licenses": "SC License 75342 · NC License 319115",
+  "brokerageCompliance": "Rupesh Patel Home Selling Team is a real estate team brokered by eXp Realty.",
+  "handlingLine": "You work with me directly, and my team handles scheduling and paperwork so nothing slows down.",
+  "proof": {
+    "years": "17+ years serving the Upstate",
+    "transactions": "More than 1,500 career transactions",
+    "annual": "70+ transactions a year in recent years",
+    "icon": "6-time eXp ICON Agent",
+    "reviews": "181 Google reviews, 4.9 stars",
+    "reviewsAsOf": "November 4, 2026",
+    "shortSales": "More than 100 short sales handled"
+  },
+  "serviceAreasNote": "Match this list to the 20 GBP service areas before launch.",
+  "serviceAreas": [
+    "Spartanburg",
+    "Greenville",
+    "Boiling Springs",
+    "Inman",
+    "Moore",
+    "Duncan",
+    "Lyman",
+    "Roebuck",
+    "Greer",
+    "Wellford",
+    "Reidville",
+    "Campobello",
+    "Landrum",
+    "Chesnee",
+    "Woodruff",
+    "Taylors",
+    "Mauldin",
+    "Simpsonville",
+    "Spartanburg County",
+    "Greenville County"
+  ],
+  "mlsClosingsLabel": "MLS closings since July 2009",
+  "mlsClosings": [
+    {
+      "town": "Spartanburg",
+      "count": 297
+    },
+    {
+      "town": "Boiling Springs",
+      "count": 149
+    },
+    {
+      "town": "Inman",
+      "count": 97
+    },
+    {
+      "town": "Moore",
+      "count": 55
+    },
+    {
+      "town": "Chesnee",
+      "count": 34
+    },
+    {
+      "town": "Greenville",
+      "count": 29
+    },
+    {
+      "town": "Greer",
+      "count": 26
+    },
+    {
+      "town": "Gaffney",
+      "count": 26
+    },
+    {
+      "town": "Woodruff",
+      "count": 25
+    },
+    {
+      "town": "Duncan",
+      "count": 22
+    },
+    {
+      "town": "Roebuck",
+      "count": 22
+    },
+    {
+      "town": "Simpsonville",
+      "count": 17
+    },
+    {
+      "town": "Lyman",
+      "count": 16
+    },
+    {
+      "town": "Wellford",
+      "count": 15
+    },
+    {
+      "town": "Campobello",
+      "count": 13
+    },
+    {
+      "town": "Pacolet",
+      "count": 9
+    },
+    {
+      "town": "Landrum",
+      "count": 8
+    },
+    {
+      "town": "Union",
+      "count": 7
+    },
+    {
+      "town": "Cowpens",
+      "count": 6
+    },
+    {
+      "town": "Taylors",
+      "count": 6
+    }
+  ],
+  "mlsClosingsTotal": 918,
+  "nav": [
+    {
+      "label": "Sell Your Home",
+      "url": "/sell/"
+    },
+    {
+      "label": "Home Value",
+      "url": "/home-value/"
+    },
+    {
+      "label": "Seller Situations",
+      "url": "/seller-situations/"
+    },
+    {
+      "label": "Areas",
+      "url": "/areas/"
+    },
+    {
+      "label": "Tools",
+      "url": "/tools/"
+    },
+    {
+      "label": "Results",
+      "url": "/reviews-results/"
+    },
+    {
+      "label": "About",
+      "url": "/about/"
+    },
+    {
+      "label": "Blog",
+      "url": "/blog/"
+    }
+  ],
+  "staging": true,
+  "brokerageUrl": "https://exprealty.com",
+  "searchUrl": "https://www.upstatepropertyfinder.com",
+  "contentUpdated": "2026-11-04",
+  "contentUpdatedLabel": "November 2026",
+  "menu": [
+    {
+      "heading": "Selling",
+      "links": [
+        {
+          "label": "Sell Your Home",
+          "url": "/sell/"
+        },
+        {
+          "label": "What's My Home Worth?",
+          "url": "/home-value/"
+        },
+        {
+          "label": "Seller Situations",
+          "url": "/seller-situations/"
+        },
+        {
+          "label": "Evaluating a Cash Offer",
+          "url": "/seller-situations/how-to-evaluate-a-cash-offer/"
+        },
+        {
+          "label": "Seller and Buyer Tools",
+          "url": "/tools/"
+        }
+      ]
+    },
+    {
+      "heading": "Moving and Buying",
+      "links": [
+        {
+          "label": "Relocating to the Upstate",
+          "url": "/relocation/"
+        },
+        {
+          "label": "Search Homes for Sale",
+          "url": "https://www.upstatepropertyfinder.com",
+          "external": true
+        },
+        {
+          "label": "Land and Acreage",
+          "url": "/seller-situations/land-acreage/"
+        },
+        {
+          "label": "Payment Calculator",
+          "url": "/tools/#payment"
+        }
+      ]
+    },
+    {
+      "heading": "Areas",
+      "links": [
+        {
+          "label": "Spartanburg",
+          "url": "/areas/spartanburg/"
+        },
+        {
+          "label": "Boiling Springs",
+          "url": "/areas/boiling-springs/"
+        },
+        {
+          "label": "Inman",
+          "url": "/areas/inman/"
+        },
+        {
+          "label": "Moore",
+          "url": "/areas/moore/"
+        },
+        {
+          "label": "Greenville",
+          "url": "/areas/greenville/"
+        },
+        {
+          "label": "All areas",
+          "url": "/areas/"
+        }
+      ]
+    },
+    {
+      "heading": "Rupesh and the Team",
+      "links": [
+        {
+          "label": "About",
+          "url": "/about/"
+        },
+        {
+          "label": "Reviews and Results",
+          "url": "/reviews-results/"
+        },
+        {
+          "label": "Blog",
+          "url": "/blog/"
+        },
+        {
+          "label": "Contact",
+          "url": "/contact/"
+        }
+      ]
+    }
+  ],
+  "primaryNav": [
+    {
+      "label": "Sell Your Home",
+      "url": "/sell/"
+    },
+    {
+      "label": "Home Value",
+      "url": "/home-value/"
+    },
+    {
+      "label": "About",
+      "url": "/about/"
+    }
+  ]
+}

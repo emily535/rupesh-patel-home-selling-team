@@ -1,0 +1,18 @@
+[build]
+  command = "npm run build"
+  publish = "_site"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# STAGING ONLY. Keeps the preview out of Google until launch.
+# Remove this block on launch day (see README launch checklist).
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[redirects]]
+  from = "/sell-with-rupesh"
+  to = "/sell/"
+  status = 301

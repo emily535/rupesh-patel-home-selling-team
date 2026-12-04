@@ -1,0 +1,37 @@
+---
+layout: base.njk
+permalink: /blog/
+metaTitle: "Blog | Selling a Home in Spartanburg and the Upstate | Rupesh Patel"
+metaDescription: "Straight answers to the questions Spartanburg County and Greenville sellers and buyers ask, from Rupesh Patel."
+bodyClass: ""
+---
+{% import "forms.njk" as forms %}
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Blog</p>
+    <h1>Questions Upstate sellers and buyers ask, answered</h1>
+    <p class="answer">Every post answers one real question from Spartanburg County and Greenville homeowners. Topics: Selling, Seller Situations, Upstate Areas and Land.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    {% if collections.posts.length %}
+    <div class="post-grid">
+      {% for post in collections.posts %}
+      <a class="post-card" href="{{ post.url }}">
+        {% if post.data.image %}<img src="{{ post.data.image }}" alt="" loading="lazy">{% endif %}
+        <div class="post-card-body">
+          <p class="eyebrow">{{ post.data.category }} · {{ post.date | readableDate }}</p>
+          <h2>{{ post.data.title }}</h2>
+          <p>{{ post.data.description }}</p>
+          <span class="link-arrow">Read the answer</span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+    {% else %}
+    <p class="empty">The first posts are being written now. Sign up and you'll get them as they go live.</p>
+    {% endif %}
+    <div class="signup"><p class="card-head">Get new posts by email</p>{{ forms.signup() }}</div>
+  </div>
+</section>
