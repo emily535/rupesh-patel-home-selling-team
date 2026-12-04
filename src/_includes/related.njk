@@ -1,0 +1,14 @@
+{%- set rel = related[page.url] -%}
+{%- if rel -%}
+<section class="next-steps" aria-labelledby="next-steps-h">
+  <div class="wrap">
+    <p class="eyebrow">Where to go next</p>
+    <h2 id="next-steps-h">Related answers and next steps</h2>
+    <ul class="next-grid">
+      {%- for r in rel %}
+      <li><a href="{{ r.u }}"><span class="next-t">{{ r.t }}</span><span class="next-d">{{ r.d }}</span><span class="next-a" aria-hidden="true">→</span></a></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+{%- endif -%}

@@ -1,0 +1,713 @@
+{
+ "/sell/": [
+  {
+   "t": "What's my home worth?",
+   "u": "/home-value/",
+   "d": "A free home value review built from recent sales near you."
+  },
+  {
+   "t": "Estimate your net proceeds",
+   "u": "/tools/#net",
+   "d": "See what you'd walk away with after SC selling costs."
+  },
+  {
+   "t": "How to evaluate a cash offer",
+   "u": "/seller-situations/how-to-evaluate-a-cash-offer/",
+   "d": "Speed and certainty versus your open-market net."
+  },
+  {
+   "t": "Seller situations",
+   "u": "/seller-situations/",
+   "d": "Probate, divorce, short sales and other sales that aren't simple."
+  },
+  {
+   "t": "Seller reviews and results by town",
+   "u": "/reviews-results/",
+   "d": "Real Google reviews and 918 MLS closings since 2009."
+  },
+  {
+   "t": "Spartanburg, SC real estate",
+   "u": "/areas/spartanburg/",
+   "d": "297 MLS closings since July 2009."
+  }
+ ],
+ "/home-value/": [
+  {
+   "t": "How I list and sell your home",
+   "u": "/sell/",
+   "d": "Pricing, preparation, marketing and negotiation, step by step."
+  },
+  {
+   "t": "Estimate your net proceeds",
+   "u": "/tools/#net",
+   "d": "See what you'd walk away with after SC selling costs."
+  },
+  {
+   "t": "Seller reviews and results by town",
+   "u": "/reviews-results/",
+   "d": "Real Google reviews and 918 MLS closings since 2009."
+  },
+  {
+   "t": "Your listing expired. Now what?",
+   "u": "/seller-situations/expired-listings/",
+   "d": "Why homes don't sell and how to relaunch."
+  },
+  {
+   "t": "Areas I serve",
+   "u": "/areas/",
+   "d": "Spartanburg County, Greenville and nearby Upstate towns."
+  },
+  {
+   "t": "Talk with Rupesh",
+   "u": "/contact/",
+   "d": "Call or send a note. You work with me directly."
+  }
+ ],
+ "/about/": [
+  {
+   "t": "Seller reviews and results by town",
+   "u": "/reviews-results/",
+   "d": "Real Google reviews and 918 MLS closings since 2009."
+  },
+  {
+   "t": "How I list and sell your home",
+   "u": "/sell/",
+   "d": "Pricing, preparation, marketing and negotiation, step by step."
+  },
+  {
+   "t": "Seller situations",
+   "u": "/seller-situations/",
+   "d": "Probate, divorce, short sales and other sales that aren't simple."
+  },
+  {
+   "t": "Areas I serve",
+   "u": "/areas/",
+   "d": "Spartanburg County, Greenville and nearby Upstate towns."
+  },
+  {
+   "t": "Seller and buyer questions, answered",
+   "u": "/blog/",
+   "d": "Straight answers to what Upstate homeowners ask."
+  },
+  {
+   "t": "Talk with Rupesh",
+   "u": "/contact/",
+   "d": "Call or send a note. You work with me directly."
+  }
+ ],
+ "/reviews-results/": [
+  {
+   "t": "How I list and sell your home",
+   "u": "/sell/",
+   "d": "Pricing, preparation, marketing and negotiation, step by step."
+  },
+  {
+   "t": "What's my home worth?",
+   "u": "/home-value/",
+   "d": "A free home value review built from recent sales near you."
+  },
+  {
+   "t": "Meet Rupesh and the team",
+   "u": "/about/",
+   "d": "17+ years, 1,500+ career transactions, 6-time eXp ICON Agent."
+  },
+  {
+   "t": "Spartanburg, SC real estate",
+   "u": "/areas/spartanburg/",
+   "d": "297 MLS closings since July 2009."
+  },
+  {
+   "t": "Boiling Springs, SC real estate",
+   "u": "/areas/boiling-springs/",
+   "d": "149 MLS closings since July 2009."
+  },
+  {
+   "t": "Talk with Rupesh",
+   "u": "/contact/",
+   "d": "Call or send a note. You work with me directly."
+  }
+ ],
+ "/contact/": [
+  {
+   "t": "What's my home worth?",
+   "u": "/home-value/",
+   "d": "A free home value review built from recent sales near you."
+  },
+  {
+   "t": "How I list and sell your home",
+   "u": "/sell/",
+   "d": "Pricing, preparation, marketing and negotiation, step by step."
+  },
+  {
+   "t": "Meet Rupesh and the team",
+   "u": "/about/",
+   "d": "17+ years, 1,500+ career transactions, 6-time eXp ICON Agent."
+  },
+  {
+   "t": "Seller reviews and results by town",
+   "u": "/reviews-results/",
+   "d": "Real Google reviews and 918 MLS closings since 2009."
+  },
+  {
+   "t": "Relocating to the Upstate",
+   "u": "/relocation/",
+   "d": "Compare towns, commutes and what to expect moving here."
+  }
+ ],
+ "/tools/": [
+  {
+   "t": "What's my home worth?",
+   "u": "/home-value/",
+   "d": "A free home value review built from recent sales near you."
+  },
+  {
+   "t": "How I list and sell your home",
+   "u": "/sell/",
+   "d": "Pricing, preparation, marketing and negotiation, step by step."
+  },
+  {
+   "t": "How to evaluate a cash offer",
+   "u": "/seller-situations/how-to-evaluate-a-cash-offer/",
+   "d": "Speed and certainty versus your open-market net."
+  },
+  {
+   "t": "Relocating to the Upstate",
+   "u": "/relocation/",
+   "d": "Compare towns, commutes and what to expect moving here."
+  },
+  {
+   "t": "Selling land and acreage",
+   "u": "/seller-situations/land-acreage/",
+   "d": "Pricing, access, zoning and utilities questions."
+  },
+  {
+   "t": "Talk with Rupesh",
+   "u": "/contact/",
+   "d": "Call or send a note. You work with me directly."
+  }
+ ],
+ "/relocation/": [
+  {
+   "t": "Is Greenville, SC a good place to live?",
+   "u": "/areas/greenville/",
+   "d": "Neighborhoods, commutes and what it costs."
+  },
+  {
+   "t": "Spartanburg, SC real estate",
+   "u": "/areas/spartanburg/",
+   "d": "297 MLS closings since July 2009."
+  },
+  {
+   "t": "Boiling Springs, SC real estate",
+   "u": "/areas/boiling-springs/",
+   "d": "149 MLS closings since July 2009."
+  },
+  {
+   "t": "Inman, SC homes and land",
+   "u": "/areas/inman/",
+   "d": "97 MLS closings since July 2009."
+  },
+  {
+   "t": "Monthly payment calculator",
+   "u": "/tools/#payment",
+   "d": "Run a payment before you start touring."
+  },
+  {
+   "t": "Talk with Rupesh",
+   "u": "/contact/",
+   "d": "Call or send a note. You work with me directly."
+  }
+ ],
+ "/blog/": [
+  {
+   "t": "How I list and sell your home",
+   "u": "/sell/",
+   "d": "Pricing, preparation, marketing and negotiation, step by step."
+  },
+  {
+   "t": "What's my home worth?",
+   "u": "/home-value/",
+   "d": "A free home value review built from recent sales near you."
+  },
+  {
+   "t": "Seller situations",
+   "u": "/seller-situations/",
+   "d": "Probate, divorce, short sales and other sales that aren't simple."
+  },
+  {
+   "t": "Areas I serve",
+   "u": "/areas/",
+   "d": "Spartanburg County, Greenville and nearby Upstate towns."
+  }
+ ],
+ "/seller-situations/": [
+  {
+   "t": "What's my home worth?",
+   "u": "/home-value/",
+   "d": "A free home value review built from recent sales near you."
+  },
+  {
+   "t": "How I list and sell your home",
+   "u": "/sell/",
+   "d": "Pricing, preparation, marketing and negotiation, step by step."
+  },
+  {
+   "t": "How to evaluate a cash offer",
+   "u": "/seller-situations/how-to-evaluate-a-cash-offer/",
+   "d": "Speed and certainty versus your open-market net."
+  },
+  {
+   "t": "Seller reviews and results by town",
+   "u": "/reviews-results/",
+   "d": "Real Google reviews and 918 MLS closings since 2009."
+  },
+  {
+   "t": "Talk with Rupesh",
+   "u": "/contact/",
+   "d": "Call or send a note. You work with me directly."
+  }
+ ],
+ "/seller-situations/probate-inherited-property/": [
+  {
+   "t": "What's my home worth?",
+   "u": "/home-value/",
+   "d": "A free home value review built from recent sales near you."
+  },
+  {
+   "t": "Selling a house you don't live in",
+   "u": "/seller-situations/selling-a-house-you-dont-live-in/",
+   "d": "Selling a vacant, rental or out-of-town property."
+  },
+  {
+   "t": "How to evaluate a cash offer",
+   "u": "/seller-situations/how-to-evaluate-a-cash-offer/",
+   "d": "Speed and certainty versus your open-market net."
+  },
+  {
+   "t": "Downsizing in the Upstate",
+   "u": "/seller-situations/downsizing/",
+   "d": "Timing your sale and your next move."
+  },
+  {
+   "t": "Spartanburg, SC real estate",
+   "u": "/areas/spartanburg/",
+   "d": "297 MLS closings since July 2009."
+  },
+  {
+   "t": "Talk with Rupesh",
+   "u": "/contact/",
+   "d": "Call or send a note. You work with me directly."
+  }
+ ],
+ "/seller-situations/divorce/": [
+  {
+   "t": "What's my home worth?",
+   "u": "/home-value/",
+   "d": "A free home value review built from recent sales near you."
+  },
+  {
+   "t": "How to evaluate a cash offer",
+   "u": "/seller-situations/how-to-evaluate-a-cash-offer/",
+   "d": "Speed and certainty versus your open-market net."
+  },
+  {
+   "t": "Pre-foreclosure and short sales",
+   "u": "/seller-situations/pre-foreclosure-short-sale/",
+   "d": "Options if you're behind or owe more than it's worth."
+  },
+  {
+   "t": "Downsizing in the Upstate",
+   "u": "/seller-situations/downsizing/",
+   "d": "Timing your sale and your next move."
+  },
+  {
+   "t": "Seller reviews and results by town",
+   "u": "/reviews-results/",
+   "d": "Real Google reviews and 918 MLS closings since 2009."
+  },
+  {
+   "t": "Talk with Rupesh",
+   "u": "/contact/",
+   "d": "Call or send a note. You work with me directly."
+  }
+ ],
+ "/seller-situations/pre-foreclosure-short-sale/": [
+  {
+   "t": "What's my home worth?",
+   "u": "/home-value/",
+   "d": "A free home value review built from recent sales near you."
+  },
+  {
+   "t": "How to evaluate a cash offer",
+   "u": "/seller-situations/how-to-evaluate-a-cash-offer/",
+   "d": "Speed and certainty versus your open-market net."
+  },
+  {
+   "t": "Selling a house during a divorce",
+   "u": "/seller-situations/divorce/",
+   "d": "How the sale, timing and proceeds usually work."
+  },
+  {
+   "t": "Your listing expired. Now what?",
+   "u": "/seller-situations/expired-listings/",
+   "d": "Why homes don't sell and how to relaunch."
+  },
+  {
+   "t": "Meet Rupesh and the team",
+   "u": "/about/",
+   "d": "17+ years, 1,500+ career transactions, 6-time eXp ICON Agent."
+  },
+  {
+   "t": "Talk with Rupesh",
+   "u": "/contact/",
+   "d": "Call or send a note. You work with me directly."
+  }
+ ],
+ "/seller-situations/selling-a-house-you-dont-live-in/": [
+  {
+   "t": "What's my home worth?",
+   "u": "/home-value/",
+   "d": "A free home value review built from recent sales near you."
+  },
+  {
+   "t": "Selling an inherited or probate home",
+   "u": "/seller-situations/probate-inherited-property/",
+   "d": "The South Carolina steps, in order."
+  },
+  {
+   "t": "How to evaluate a cash offer",
+   "u": "/seller-situations/how-to-evaluate-a-cash-offer/",
+   "d": "Speed and certainty versus your open-market net."
+  },
+  {
+   "t": "Selling land and acreage",
+   "u": "/seller-situations/land-acreage/",
+   "d": "Pricing, access, zoning and utilities questions."
+  },
+  {
+   "t": "Estimate your net proceeds",
+   "u": "/tools/#net",
+   "d": "See what you'd walk away with after SC selling costs."
+  },
+  {
+   "t": "Talk with Rupesh",
+   "u": "/contact/",
+   "d": "Call or send a note. You work with me directly."
+  }
+ ],
+ "/seller-situations/how-to-evaluate-a-cash-offer/": [
+  {
+   "t": "What's my home worth?",
+   "u": "/home-value/",
+   "d": "A free home value review built from recent sales near you."
+  },
+  {
+   "t": "Estimate your net proceeds",
+   "u": "/tools/#net",
+   "d": "See what you'd walk away with after SC selling costs."
+  },
+  {
+   "t": "Pre-foreclosure and short sales",
+   "u": "/seller-situations/pre-foreclosure-short-sale/",
+   "d": "Options if you're behind or owe more than it's worth."
+  },
+  {
+   "t": "Selling an inherited or probate home",
+   "u": "/seller-situations/probate-inherited-property/",
+   "d": "The South Carolina steps, in order."
+  },
+  {
+   "t": "How I list and sell your home",
+   "u": "/sell/",
+   "d": "Pricing, preparation, marketing and negotiation, step by step."
+  },
+  {
+   "t": "Talk with Rupesh",
+   "u": "/contact/",
+   "d": "Call or send a note. You work with me directly."
+  }
+ ],
+ "/seller-situations/downsizing/": [
+  {
+   "t": "What's my home worth?",
+   "u": "/home-value/",
+   "d": "A free home value review built from recent sales near you."
+  },
+  {
+   "t": "Selling an inherited or probate home",
+   "u": "/seller-situations/probate-inherited-property/",
+   "d": "The South Carolina steps, in order."
+  },
+  {
+   "t": "Selling a house you don't live in",
+   "u": "/seller-situations/selling-a-house-you-dont-live-in/",
+   "d": "Selling a vacant, rental or out-of-town property."
+  },
+  {
+   "t": "Boiling Springs, SC real estate",
+   "u": "/areas/boiling-springs/",
+   "d": "149 MLS closings since July 2009."
+  },
+  {
+   "t": "Estimate your net proceeds",
+   "u": "/tools/#net",
+   "d": "See what you'd walk away with after SC selling costs."
+  },
+  {
+   "t": "Talk with Rupesh",
+   "u": "/contact/",
+   "d": "Call or send a note. You work with me directly."
+  }
+ ],
+ "/seller-situations/expired-listings/": [
+  {
+   "t": "What's my home worth?",
+   "u": "/home-value/",
+   "d": "A free home value review built from recent sales near you."
+  },
+  {
+   "t": "How I list and sell your home",
+   "u": "/sell/",
+   "d": "Pricing, preparation, marketing and negotiation, step by step."
+  },
+  {
+   "t": "Seller reviews and results by town",
+   "u": "/reviews-results/",
+   "d": "Real Google reviews and 918 MLS closings since 2009."
+  },
+  {
+   "t": "How to evaluate a cash offer",
+   "u": "/seller-situations/how-to-evaluate-a-cash-offer/",
+   "d": "Speed and certainty versus your open-market net."
+  },
+  {
+   "t": "Meet Rupesh and the team",
+   "u": "/about/",
+   "d": "17+ years, 1,500+ career transactions, 6-time eXp ICON Agent."
+  },
+  {
+   "t": "Talk with Rupesh",
+   "u": "/contact/",
+   "d": "Call or send a note. You work with me directly."
+  }
+ ],
+ "/seller-situations/land-acreage/": [
+  {
+   "t": "Inman, SC homes and land",
+   "u": "/areas/inman/",
+   "d": "97 MLS closings since July 2009."
+  },
+  {
+   "t": "Moore, SC real estate",
+   "u": "/areas/moore/",
+   "d": "55 MLS closings since July 2009."
+  },
+  {
+   "t": "What's my home worth?",
+   "u": "/home-value/",
+   "d": "A free home value review built from recent sales near you."
+  },
+  {
+   "t": "Relocating to the Upstate",
+   "u": "/relocation/",
+   "d": "Compare towns, commutes and what to expect moving here."
+  },
+  {
+   "t": "Selling a house you don't live in",
+   "u": "/seller-situations/selling-a-house-you-dont-live-in/",
+   "d": "Selling a vacant, rental or out-of-town property."
+  },
+  {
+   "t": "Talk with Rupesh",
+   "u": "/contact/",
+   "d": "Call or send a note. You work with me directly."
+  }
+ ],
+ "/areas/": [
+  {
+   "t": "What's my home worth?",
+   "u": "/home-value/",
+   "d": "A free home value review built from recent sales near you."
+  },
+  {
+   "t": "How I list and sell your home",
+   "u": "/sell/",
+   "d": "Pricing, preparation, marketing and negotiation, step by step."
+  },
+  {
+   "t": "Relocating to the Upstate",
+   "u": "/relocation/",
+   "d": "Compare towns, commutes and what to expect moving here."
+  },
+  {
+   "t": "Seller reviews and results by town",
+   "u": "/reviews-results/",
+   "d": "Real Google reviews and 918 MLS closings since 2009."
+  },
+  {
+   "t": "Seller situations",
+   "u": "/seller-situations/",
+   "d": "Probate, divorce, short sales and other sales that aren't simple."
+  }
+ ],
+ "/areas/spartanburg/": [
+  {
+   "t": "Boiling Springs, SC real estate",
+   "u": "/areas/boiling-springs/",
+   "d": "149 MLS closings since July 2009."
+  },
+  {
+   "t": "Inman, SC homes and land",
+   "u": "/areas/inman/",
+   "d": "97 MLS closings since July 2009."
+  },
+  {
+   "t": "How I list and sell your home",
+   "u": "/sell/",
+   "d": "Pricing, preparation, marketing and negotiation, step by step."
+  },
+  {
+   "t": "What's my home worth?",
+   "u": "/home-value/",
+   "d": "A free home value review built from recent sales near you."
+  },
+  {
+   "t": "Seller reviews and results by town",
+   "u": "/reviews-results/",
+   "d": "Real Google reviews and 918 MLS closings since 2009."
+  },
+  {
+   "t": "Relocating to the Upstate",
+   "u": "/relocation/",
+   "d": "Compare towns, commutes and what to expect moving here."
+  }
+ ],
+ "/areas/boiling-springs/": [
+  {
+   "t": "Spartanburg, SC real estate",
+   "u": "/areas/spartanburg/",
+   "d": "297 MLS closings since July 2009."
+  },
+  {
+   "t": "Inman, SC homes and land",
+   "u": "/areas/inman/",
+   "d": "97 MLS closings since July 2009."
+  },
+  {
+   "t": "How I list and sell your home",
+   "u": "/sell/",
+   "d": "Pricing, preparation, marketing and negotiation, step by step."
+  },
+  {
+   "t": "What's my home worth?",
+   "u": "/home-value/",
+   "d": "A free home value review built from recent sales near you."
+  },
+  {
+   "t": "Downsizing in the Upstate",
+   "u": "/seller-situations/downsizing/",
+   "d": "Timing your sale and your next move."
+  },
+  {
+   "t": "Seller reviews and results by town",
+   "u": "/reviews-results/",
+   "d": "Real Google reviews and 918 MLS closings since 2009."
+  }
+ ],
+ "/areas/inman/": [
+  {
+   "t": "Selling land and acreage",
+   "u": "/seller-situations/land-acreage/",
+   "d": "Pricing, access, zoning and utilities questions."
+  },
+  {
+   "t": "Boiling Springs, SC real estate",
+   "u": "/areas/boiling-springs/",
+   "d": "149 MLS closings since July 2009."
+  },
+  {
+   "t": "Spartanburg, SC real estate",
+   "u": "/areas/spartanburg/",
+   "d": "297 MLS closings since July 2009."
+  },
+  {
+   "t": "What's my home worth?",
+   "u": "/home-value/",
+   "d": "A free home value review built from recent sales near you."
+  },
+  {
+   "t": "How I list and sell your home",
+   "u": "/sell/",
+   "d": "Pricing, preparation, marketing and negotiation, step by step."
+  },
+  {
+   "t": "Relocating to the Upstate",
+   "u": "/relocation/",
+   "d": "Compare towns, commutes and what to expect moving here."
+  }
+ ],
+ "/areas/moore/": [
+  {
+   "t": "Spartanburg, SC real estate",
+   "u": "/areas/spartanburg/",
+   "d": "297 MLS closings since July 2009."
+  },
+  {
+   "t": "Is Greenville, SC a good place to live?",
+   "u": "/areas/greenville/",
+   "d": "Neighborhoods, commutes and what it costs."
+  },
+  {
+   "t": "Selling land and acreage",
+   "u": "/seller-situations/land-acreage/",
+   "d": "Pricing, access, zoning and utilities questions."
+  },
+  {
+   "t": "What's my home worth?",
+   "u": "/home-value/",
+   "d": "A free home value review built from recent sales near you."
+  },
+  {
+   "t": "How I list and sell your home",
+   "u": "/sell/",
+   "d": "Pricing, preparation, marketing and negotiation, step by step."
+  },
+  {
+   "t": "Relocating to the Upstate",
+   "u": "/relocation/",
+   "d": "Compare towns, commutes and what to expect moving here."
+  }
+ ],
+ "/areas/greenville/": [
+  {
+   "t": "Relocating to the Upstate",
+   "u": "/relocation/",
+   "d": "Compare towns, commutes and what to expect moving here."
+  },
+  {
+   "t": "Spartanburg, SC real estate",
+   "u": "/areas/spartanburg/",
+   "d": "297 MLS closings since July 2009."
+  },
+  {
+   "t": "Moore, SC real estate",
+   "u": "/areas/moore/",
+   "d": "55 MLS closings since July 2009."
+  },
+  {
+   "t": "What's my home worth?",
+   "u": "/home-value/",
+   "d": "A free home value review built from recent sales near you."
+  },
+  {
+   "t": "How I list and sell your home",
+   "u": "/sell/",
+   "d": "Pricing, preparation, marketing and negotiation, step by step."
+  },
+  {
+   "t": "Seller reviews and results by town",
+   "u": "/reviews-results/",
+   "d": "Real Google reviews and 918 MLS closings since 2009."
+  }
+ ]
+}
