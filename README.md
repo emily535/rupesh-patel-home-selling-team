@@ -45,3 +45,14 @@ Note: pages in `src/pages/` were rebuilt from the live site on Dec 4, 2026, afte
 - [ ] Test-submit every form; set form email notifications to Rupesh and Emily
 - [ ] eXp state broker approval of site and logo use
 - [ ] Add landing page URLs to the Google product cards
+
+## Dec 7, 2026 · Rupesh's review changes
+
+- Homepage hero is one still photo with a darker navy overlay (no rotation, no zoom, no scroll animations). Swap the photo in `src/index.njk` front matter: `heroImage: { img, alt, pos }`. Options built: `home-landrum` (default), `home-victoria`, `home-woodlake`, `home-margo`.
+- Inner pages now match the homepage: navy header and page heads, Cinzel display headings, Montserrat labels, cream backgrounds, logo gold.
+- "About Rupesh" everywhere ("and the Team" removed). Byline reads "REALTOR® | eXp Realty". His story is on the About page.
+- Address handoff: homepage address goes to `/home-value/`, shows "Got it: [address]", scrolls to the form; on phones the form sits right under the headline.
+- "When are you thinking of selling?" defaults to "Choose one".
+- "Search Homes" in the desktop menu and a Search Homes button in every area page's buyer section.
+- Bigger mobile Call button, sticky mobile Call / Free Home Value bar, bigger homepage phone number.
+- Still open: Privacy "[pending]" notes until CRM and Analytics are connected; Draft banner comes off at launch.

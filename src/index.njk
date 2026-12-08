@@ -5,11 +5,7 @@ bodyClass: home
 preloadHero: true
 metaTitle: "Spartanburg SC Realtor | Rupesh Patel Home Selling Team | eXp Realty"
 metaDescription: "Spartanburg SC Realtor Rupesh Patel leads a home selling team with 17+ years in the Upstate, 1,500+ career transactions and 181 Google reviews. Free home valuation."
-heroSlides:
-  - { img: "home-landrum", alt: "Stone home with a circular drive and landscaped yard in the Upstate of South Carolina" }
-  - { img: "home-victoria", alt: "Classic brick Cape Cod home with black awnings in Spartanburg County" }
-  - { img: "home-woodlake", alt: "Craftsman-style home with a long driveway and detached garage in Spartanburg County" }
-  - { img: "home-margo", alt: "Two-story home with a covered front porch in Spartanburg County" }
+heroImage: { img: "home-landrum", alt: "Stone home with a circular drive and landscaped yard in the Upstate of South Carolina", pos: "50% 55%" }
 reviewsList:
   - { q: "This is the second house he has sold for me and both were sold within a week. The last house was during a slow market and most houses are taking weeks and even months to sell.", n: "Steven H.", d: "June 2026" }
   - { q: "Rupesh and his team were great throughout the whole process. My house was under contract in 9 days! Would definitely use him again and refer him to everyone.", n: "Kristen M.", d: "June 2026" }
@@ -50,71 +46,29 @@ faqList:
   pin: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>'
 } -%}
 
-<section class="hx-hero hero-full" aria-label="Introduction">
-  <div class="hero-slides" aria-hidden="true">
-    {% for s in heroSlides %}
-    <picture class="hero-slide{% if loop.first %} is-active{% endif %}">
-      <source media="(max-width: 900px)" srcset="/assets/img/{{ s.img }}-sm.jpg">
-      <img src="/assets/img/{{ s.img }}.jpg" alt="{{ s.alt }}" {% if loop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %} width="1920" height="1080">
-    </picture>
-    {% endfor %}
-  </div>
+<section class="hx-hero" aria-label="Introduction">
+  <picture class="hx-still" aria-hidden="true">
+    <source media="(max-width: 900px)" srcset="/assets/img/{{ heroImage.img }}-sm.jpg">
+    <img src="/assets/img/{{ heroImage.img }}.jpg" alt="{{ heroImage.alt }}" fetchpriority="high" width="1920" height="1080" style="object-position: {{ heroImage.pos }}">
+  </picture>
   <div class="hx-shade"></div>
   <div class="wrap hx-inner">
     <div class="hx-copy">
-      <p class="hx-kicker rise" style="--d:0s">{{ icon.pin | safe }} Spartanburg · Upstate South Carolina</p>
-      <h1 class="hx-title rise" style="--d:.1s">Selling your home <span class="nowrap">in the Upstate?</span></h1>
-      <span class="hx-rule rise" style="--d:.2s" aria-hidden="true"></span>
-      <p class="hx-sub rise" style="--d:.25s">Start with a real price and a clear plan. 17+ years and more than 1,500 career transactions across Spartanburg County and Greenville.</p>
-      <p class="hx-label rise" style="--d:.3s">Thinking about selling? Get a real price from Rupesh, not an online estimate.</p>
-      <form class="hx-form rise" style="--d:.35s" action="/home-value/" method="GET">
+      <p class="hx-kicker">{{ icon.pin | safe }} Spartanburg · Upstate South Carolina</p>
+      <h1 class="hx-title">Selling your home <span class="nowrap">in the Upstate?</span></h1>
+      <span class="hx-rule" aria-hidden="true"></span>
+      <p class="hx-sub">Start with a real price and a clear plan. 17+ years and more than 1,500 career transactions across Spartanburg County and Greenville.</p>
+      <p class="hx-label">Thinking about selling? Get a real price from Rupesh, not an online estimate.</p>
+      <form class="hx-form" data-handoff action="/home-value/" method="GET">
         <label class="sr-only" for="hero-address">Your home's address</label>
         <input id="hero-address" name="address" placeholder="Enter your home's address" autocomplete="street-address">
         <button class="hx-btn" type="submit">What's it worth?</button>
       </form>
-      <p class="hx-call rise" style="--d:.4s">Or call <a href="tel:{{ site.phoneHref }}">{{ site.phone }}</a></p>
+      <p class="hx-call">Or call me directly <a class="hx-phone" href="tel:{{ site.phoneHref }}">{{ site.phone }}</a></p>
     </div>
-    <ul class="hx-words rise" style="--d:.5s" aria-label="Experience, integrity, results">
+    <ul class="hx-words" aria-label="Experience, integrity, results">
       <li>Experience</li><li>Integrity</li><li>Results</li>
     </ul>
-  </div>
-  <div class="hx-bottom wrap">
-    <div class="hx-dots" aria-hidden="true">{% for s in heroSlides %}<span class="{% if loop.first %}on{% endif %}"><i></i></span>{% endfor %}</div>
-    <button class="hero-pause" type="button" aria-label="Pause slideshow" aria-pressed="false"><span></span><span></span></button>
-  </div>
-</section>
-
-<section class="hx-proof" id="proof" aria-label="Track record">
-  <img class="hx-crest-bg" src="/assets/img/crest-gold.png" alt="" aria-hidden="true" width="200" height="189" loading="lazy">
-  <div class="wrap">
-    <ul class="hx-stats">
-      <li class="fx">{{ icon.years | safe }}<strong>17+</strong><span>Years serving<br>the Upstate</span></li>
-      <li class="fx" style="--d:.08s">{{ icon.deals | safe }}<strong>1,500+</strong><span>Career<br>transactions</span></li>
-      <li class="fx" style="--d:.16s">{{ icon.star | safe }}<strong>4.9</strong><span>181 reviews<br>on Google</span></li>
-      <li class="fx" style="--d:.24s">{{ icon.award | safe }}<strong>6-Time</strong><span>eXp ICON<br>Agent</span></li>
-    </ul>
-    <p class="hx-script fx">A stronger Upstate, together.</p>
-  </div>
-</section>
-
-<section class="hx-meet">
-  <div class="wrap hx-meet-grid">
-    <figure class="hx-portrait fx">
-      <img src="/assets/img/rupesh-patel-brick.jpg" alt="Rupesh Patel, Spartanburg SC Realtor with eXp Realty" width="1000" height="1000" loading="lazy">
-      <figcaption><span>Rupesh Patel</span>Lead agent · Rupesh Patel Home Selling Team</figcaption>
-    </figure>
-    <div class="hx-meet-copy fx" style="--d:.1s">
-      <p class="hx-eyebrow">Who handles your sale</p>
-      <h2 class="hx-h2">You work with me directly.</h2>
-      <p class="hx-lead">I'm Rupesh Patel, a Spartanburg Realtor with eXp Realty, and I lead the Rupesh Patel Home Selling Team, a real estate team focused on sellers. My team handles scheduling and paperwork so nothing slows down.</p>
-      <ul class="hx-chips">
-        <li><strong>918</strong> MLS closings since July 2009</li>
-        <li><strong>100+</strong> short sales handled</li>
-        <li><strong>70+</strong> transactions a year recently</li>
-      </ul>
-      <p class="hx-sign" aria-hidden="true">Rupesh Patel</p>
-      <a class="hx-link" href="/about/">Meet Rupesh and the team</a>
-    </div>
   </div>
 </section>
 

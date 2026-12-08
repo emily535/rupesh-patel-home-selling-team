@@ -9,7 +9,7 @@ bodyClass: ""
     
 
 
-<section class="page-head">
+<section class="page-head hv-head">
   <div class="wrap two-col">
     <div>
       <p class="eyebrow">Free Home Valuation</p>
@@ -18,15 +18,15 @@ bodyClass: ""
   <img src="/assets/img/rupesh-patel-avatar.jpg" alt="Rupesh Patel" width="48" height="48" loading="eager">
   <div>
     <p class="byline-name">Rupesh Patel</p>
-    <p class="byline-meta">Lead agent, Rupesh Patel Home Selling Team | eXp Realty · 17+ years in the Upstate · 6-time eXp ICON Agent · Updated November 2026 · <a href="/about/">Bio</a></p>
+    <p class="byline-meta">REALTOR® | eXp Realty · 17+ years in the Upstate · 6-time eXp ICON Agent · Updated November 2026 · <a href="/about/">Bio</a></p>
   </div>
 </div>
 
       <p class="answer">Curious what your home would sell for today? I'll prepare a free home value review using recent sales in your neighborhood, not an automated online estimate. You'll see the comparable homes, what they sold for and why, and where your home fits. No pressure and no obligation.</p>
       <p>Serving Spartanburg, Greenville, Boiling Springs, Inman, Moore, Duncan, Lyman and the rest of Spartanburg County.</p>
     </div>
-    <aside class="side-card">
-      
+    <aside class="side-card hv-card" id="valuation">
+      <p class="card-head">Request your free home value review</p>
 <form action='/thank-you/' class='lead-form' method='POST' name='home-valuation' data-netlify="true" netlify-honeypot="bot-field">
   <input type="hidden" name="form-name" value="home-valuation">
   <input type="hidden" name="source-page" value="home-value">
@@ -39,7 +39,7 @@ bodyClass: ""
   <label>Email<input name="email" type="email" required autocomplete="email"></label>
   <label>When are you thinking of selling?
     <select name="timeline">
-      <option>Next 30 days</option><option>1 to 3 months</option><option>3 to 6 months</option><option>6 to 12 months</option><option>Just curious</option>
+      <option value="" selected disabled>Choose one</option><option>Next 30 days</option><option>1 to 3 months</option><option>3 to 6 months</option><option>6 to 12 months</option><option>Just curious</option>
     </select>
   </label>
   <label>Anything I should know about the home?<textarea name="notes" rows="3"></textarea></label>

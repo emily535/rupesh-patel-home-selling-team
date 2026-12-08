@@ -250,7 +250,7 @@
       ]
     },
     {
-      "heading": "Rupesh and the Team",
+      "heading": "About Rupesh",
       "links": [
         {
           "label": "About",
@@ -281,7 +281,12 @@
       "url": "/home-value/"
     },
     {
-      "label": "About",
+      "label": "Search Homes",
+      "url": "https://www.upstatepropertyfinder.com",
+      "external": true
+    },
+    {
+      "label": "About Rupesh",
       "url": "/about/"
     }
   ]

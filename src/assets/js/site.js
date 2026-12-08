@@ -171,7 +171,27 @@
     els.forEach(function (el) { io.observe(el); });
   } else { els.forEach(function (el) { el.classList.add("in"); }); }
 
-  // Prefill the valuation form from the hero address field
+  // Address handoff: prefill, confirm, and bring the form into view
   var addr = new URLSearchParams(location.search).get("address");
-  if (addr) document.querySelectorAll('form[name="home-valuation"] input[name="address"]').forEach(function (inp) { inp.value = addr; });
+  if (addr) {
+    addr = addr.trim().slice(0, 200);
+    document.querySelectorAll('form[name="home-valuation"]').forEach(function (f) {
+      var inp = f.querySelector('input[name="address"]');
+      if (inp) inp.value = addr;
+      var got = document.createElement("p");
+      got.className = "hv-got";
+      got.appendChild(document.createTextNode("Got it: "));
+      var b = document.createElement("strong"); b.textContent = addr; got.appendChild(b);
+      got.appendChild(document.createTextNode(". Add your name and email, and I'll prepare your home value review."));
+      f.insertBefore(got, f.firstChild);
+    });
+    var target = document.getElementById("valuation");
+    if (target) {
+      setTimeout(function () {
+        var y = target.getBoundingClientRect().top + window.pageYOffset - 90;
+        window.scrollTo(0, y);
+        var nm = target.querySelector('input[name="name"]'); if (nm) nm.focus({ preventScroll: true });
+      }, 60);
+    }
+  }
 })();
