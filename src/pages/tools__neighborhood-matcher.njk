@@ -1,0 +1,60 @@
+---
+layout: "base.njk"
+permalink: "/tools/neighborhood-matcher/"
+metaTitle: "Which Upstate SC Town Fits Me? Neighborhood Matcher | Rupesh Patel"
+metaDescription: "Answer six questions about your commute, budget, lot and setting, and Spartanburg Realtor Rupesh Patel will reply with the Upstate towns to look at first."
+bodyClass: "tool-page"
+---
+{% raw %}
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · For Buyers and Movers</p>
+    <h1>Which Upstate town fits what I want?</h1>
+    <div class="byline">
+  <img src="/assets/img/rupesh-patel-avatar.jpg" alt="Rupesh Patel" width="48" height="48" loading="eager">
+  <div>
+    <p class="byline-name">Rupesh Patel</p>
+    <p class="byline-meta">REALTOR® | eXp Realty · 17+ years in the Upstate · 6-time eXp ICON Agent · Updated December 2026 · <a href="/about/">Bio</a></p>
+  </div>
+</div>
+    <p class="answer">Answer six questions and I'll reply personally with the towns I'd look at first and the honest tradeoffs of each.</p>
+  </div>
+</section>
+
+<section class="section tool">
+  <div class="wrap two-col">
+    <div>
+      <h2>What I'll look at</h2>
+      <ul class="ticks">
+        <li>Your drive to work at rush hour, not just the miles</li>
+        <li>What your budget buys in each town right now</li>
+        <li>Lot size, setting and the age of the homes</li>
+        <li>Anything else you tell me matters</li>
+      </ul>
+      <p>Want to look on your own first? <a href="/tools/compare-neighborhoods/">Compare two towns side by side</a>.</p>
+    </div>
+    <form action="/thank-you/" class="lead-form" method="POST" name="neighborhood-match" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="neighborhood-match">
+      <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <label>Where do you commute to?<input name="commute"></label>
+      <label>Price range<select name="price"><option>Under $250K</option><option>$250K to $350K</option><option>$350K to $500K</option><option>$500K+</option></select></label>
+      <label>Lot size<select name="lot"><option>Small yard is fine</option><option>A good-sized yard</option><option>An acre or more</option></select></label>
+      <label>Setting<select name="setting"><option>In town</option><option>Suburban</option><option>Rural</option></select></label>
+      <label>New or established?<select name="age"><option>New construction</option><option>Established home</option><option>Either</option></select></label>
+      <label>Anything else that matters to you?<textarea name="priorities" rows="2"></textarea></label>
+      <div class="row"><label>Name<input name="name" required></label><label>Email<input name="email" type="email" required></label></div>
+      <button class="btn" type="submit">Send my answers</button>
+    </form>
+  </div>
+</section>
+
+<section class="section tool-faq">
+  <div class="wrap">
+    <h2>How long until I hear back?</h2><p>Every answer comes to me, and I reply personally with the towns I'd look at first.</p>
+<h2>Do I have to be ready to buy?</h2><p>No. Plenty of people use this months ahead to narrow the search before they visit.</p>
+<h2>Buying new construction?</h2><p>The builder's sales representative represents the builder's interests. I represent yours.</p>
+  </div>
+</section>
+{% endraw %}
+{% include "tool-more.njk" %}
+{% include "related.njk" %}

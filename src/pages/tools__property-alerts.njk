@@ -1,0 +1,60 @@
+---
+layout: "base.njk"
+permalink: "/tools/property-alerts/"
+metaTitle: "New Listing Alerts for Spartanburg and Upstate SC Homes | Rupesh Patel"
+metaDescription: "Get new listings in Spartanburg, Boiling Springs, Inman, Greenville and the Upstate that match your area, price and must-haves, set up by Realtor Rupesh Patel."
+bodyClass: "tool-page"
+---
+{% raw %}
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · For Buyers and Movers</p>
+    <h1>How do I hear about new Upstate listings that fit what I want?</h1>
+    <div class="byline">
+  <img src="/assets/img/rupesh-patel-avatar.jpg" alt="Rupesh Patel" width="48" height="48" loading="eager">
+  <div>
+    <p class="byline-name">Rupesh Patel</p>
+    <p class="byline-meta">REALTOR® | eXp Realty · 17+ years in the Upstate · 6-time eXp ICON Agent · Updated December 2026 · <a href="/about/">Bio</a></p>
+  </div>
+</div>
+    <p class="answer">Tell me your areas, price range and must-haves. I'll set up alerts so matching homes come to your inbox, and I'll reach out personally if something looks like a strong fit.</p>
+  </div>
+</section>
+
+<section class="section tool">
+  <div class="wrap two-col">
+    <div>
+      <h2>What you'll get</h2>
+      <ul class="ticks">
+        <li>New listings that match your criteria, sent by email</li>
+        <li>A personal note from me when a home looks like a strong fit</li>
+        <li>Straight answers on any home: how it's priced against nearby sales and what to watch for</li>
+      </ul>
+      <p>Prefer to browse on your own? <a href="https://www.upstatepropertyfinder.com" target="_blank" rel="noopener">Search homes for sale</a> anytime.</p>
+    </div>
+    <form action="/thank-you/" class="lead-form" method="POST" name="property-alerts" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="property-alerts">
+      <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <div class="row"><label>Name<input name="name" autocomplete="name" required></label><label>Email<input name="email" type="email" autocomplete="email" required></label></div>
+      <label>Phone (optional)<input name="phone" type="tel" autocomplete="tel"></label>
+      <label>Areas you're considering<input name="areas" placeholder="Boiling Springs, Inman, east Greenville"></label>
+      <div class="row"><label>Price range<select name="price" required><option value="" selected disabled>Choose one</option><option>Under $250K</option><option>$250K to $350K</option><option>$350K to $500K</option><option>$500K+</option></select></label>
+      <label>Property type<select name="type"><option value="" selected disabled>Choose one</option><option>Single-family home</option><option>Townhome or condo</option><option>Land</option><option>No preference</option></select></label></div>
+      <div class="row"><label>Bedrooms<select name="beds"><option value="" selected disabled>Choose one</option><option>2+</option><option>3+</option><option>4+</option><option>5+</option></select></label>
+      <label>Timeline<select name="timeline"><option value="" selected disabled>Choose one</option><option>As soon as possible</option><option>1 to 3 months</option><option>3 to 6 months</option><option>6 to 12 months</option><option>Just browsing</option></select></label></div>
+      <label>Anything else? (acreage, one-story, a commute, a school)<textarea name="notes" rows="2"></textarea></label>
+      <button class="btn" type="submit">Set up my alerts</button>
+    </form>
+  </div>
+</section>
+
+<section class="section tool-faq">
+  <div class="wrap">
+    <h2>How fast will I see new listings?</h2><p>Alerts go out as matching homes come on the market, so you'll see them without checking a dozen sites.</p>
+<h2>Do I have to be ready to buy?</h2><p>No. Many people start alerts months before they move. It's the easiest way to learn what your budget buys in each town.</p>
+<h2>I'm moving from out of state. Can you still help?</h2><p>Yes. I'll tour homes for you on live video, check the drive to your work at rush hour, and keep you updated until you can be here. See the <a href="/relocation/">relocation guide</a>.</p>
+  </div>
+</section>
+{% endraw %}
+{% include "tool-more.njk" %}
+{% include "related.njk" %}

@@ -1,0 +1,73 @@
+---
+layout: "base.njk"
+permalink: "/tools/house-direction/"
+metaTitle: "Which Way Does a House Face? House Direction and Sunlight Finder | Upstate SC"
+metaDescription: "See what a north, south, east or west facing house means for sunlight, warmth and the yard in Upstate South Carolina. Then ask Rupesh Patel to check a specific home."
+bodyClass: "tool-page"
+---
+{% raw %}
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · For Buyers and Movers</p>
+    <h1>Which way does this house face, and what does that mean for light?</h1>
+    <div class="byline">
+  <img src="/assets/img/rupesh-patel-avatar.jpg" alt="Rupesh Patel" width="48" height="48" loading="eager">
+  <div>
+    <p class="byline-name">Rupesh Patel</p>
+    <p class="byline-meta">REALTOR® | eXp Realty · 17+ years in the Upstate · 6-time eXp ICON Agent · Updated December 2026 · <a href="/about/">Bio</a></p>
+  </div>
+</div>
+    <p class="answer">Pick the direction the front of a home faces. You'll see when the front and back get sun, how that affects warmth and the yard, and what to check on a showing.</p>
+  </div>
+</section>
+
+<section class="section tool">
+  <div class="wrap two-col">
+    <div class="dir-tool">
+      <p class="card-head">Which way does the front door face?</p>
+      <div class="compass" role="group" aria-label="Direction the front of the home faces"><button type="button" class="dir-btn" data-dir="N" aria-pressed="false" style="--a:0deg"><span>N</span></button><button type="button" class="dir-btn" data-dir="NE" aria-pressed="false" style="--a:45deg"><span>NE</span></button><button type="button" class="dir-btn" data-dir="E" aria-pressed="false" style="--a:90deg"><span>E</span></button><button type="button" class="dir-btn" data-dir="SE" aria-pressed="false" style="--a:135deg"><span>SE</span></button><button type="button" class="dir-btn on" data-dir="S" aria-pressed="true" style="--a:180deg"><span>S</span></button><button type="button" class="dir-btn" data-dir="SW" aria-pressed="false" style="--a:225deg"><span>SW</span></button><button type="button" class="dir-btn" data-dir="W" aria-pressed="false" style="--a:270deg"><span>W</span></button><button type="button" class="dir-btn" data-dir="NW" aria-pressed="false" style="--a:315deg"><span>NW</span></button><span class="compass-core" aria-hidden="true"></span></div>
+      <form class="calc dir-find" data-calc="dirmap">
+        <label>Not sure? Enter the address<input name="addr" placeholder="123 Main St, Boiling Springs, SC"></label>
+        <a class="btn btn-ghost" data-out="dir-map" href="https://www.google.com/maps" target="_blank" rel="noopener">View it on the map</a>
+        <small class="fine">In Google Maps, switch to Satellite and look at which way the front door faces the street.</small>
+      </form>
+    </div>
+    <div class="result-card dir-result" aria-live="polite">
+      <p class="card-head" data-out="dir-title">South-facing home</p>
+      <dl class="breakdown dir-list">
+        <dt>Front of the home</dt><dd data-out="dir-front"></dd>
+        <dt>Back and backyard</dt><dd data-out="dir-back"></dd>
+        <dt>Comfort and energy</dt><dd data-out="dir-energy"></dd>
+        <dt>Check on a showing</dt><dd data-out="dir-check"></dd>
+      </dl>
+      <p class="fine">General guidance for the Upstate. Trees, lot slope, windows and the floor plan change how light actually falls in a home.</p>
+    </div>
+  </div>
+</section>
+<section class="section tool alt">
+  <div class="wrap two-col">
+    <div>
+      <h2>Want me to check a specific home?</h2>
+      <p>Send me the address. I'll tell you which way it faces, what the lot and trees mean for its light, and anything else I'd look at before you tour.</p>
+    </div>
+    <form action="/thank-you/" class="lead-form" method="POST" name="house-direction" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="house-direction">
+      <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <label>Home address<input name="address" required></label>
+      <label>What you care about (morning light, a shady yard, a garden)<input name="priorities"></label>
+      <div class="row"><label>Name<input name="name" autocomplete="name" required></label><label>Email<input name="email" type="email" autocomplete="email" required></label></div>
+      <button class="btn" type="submit">Check this home for me</button>
+    </form>
+  </div>
+</section>
+
+<section class="section tool-faq">
+  <div class="wrap">
+    <h2>Is a south-facing house better?</h2><p>It depends on what you want. In South Carolina, a south-facing front gets the most steady sun, which brightens front rooms and clears the driveway faster on frosty mornings. A north-facing front means a sunnier backyard, which many gardeners and pool owners prefer.</p>
+<h2>Which way should a house face for a shady backyard?</h2><p>A south-facing home usually has the shadiest backyard, since the house blocks the midday sun. An east-facing home gets afternoon shade out front and afternoon sun in back.</p>
+<h2>Does orientation affect energy bills?</h2><p>It can. West-facing windows take the strongest afternoon heat in summer, which can mean higher cooling costs. Shade trees, window coverings and the roof matter too, so look at the whole home.</p>
+  </div>
+</section>
+{% endraw %}
+{% include "tool-more.njk" %}
+{% include "related.njk" %}

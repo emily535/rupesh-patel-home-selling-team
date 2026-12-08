@@ -1,0 +1,53 @@
+---
+layout: "base.njk"
+permalink: "/tools/school-search/"
+metaTitle: "Homes Near Schools in Spartanburg and the Upstate SC | School Search"
+metaDescription: "Looking for homes near specific schools in Spartanburg County or Greenville? Tell Rupesh Patel the schools you want, and check ratings on the official SC School Report Cards."
+bodyClass: "tool-page"
+---
+{% raw %}
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · For Buyers and Movers</p>
+    <h1>How do I find homes near the schools I want in the Upstate?</h1>
+    <div class="byline">
+  <img src="/assets/img/rupesh-patel-avatar.jpg" alt="Rupesh Patel" width="48" height="48" loading="eager">
+  <div>
+    <p class="byline-name">Rupesh Patel</p>
+    <p class="byline-meta">REALTOR® | eXp Realty · 17+ years in the Upstate · 6-time eXp ICON Agent · Updated December 2026 · <a href="/about/">Bio</a></p>
+  </div>
+</div>
+    <p class="answer">Tell me the schools, district or grade levels you care about. I'll reply with homes and areas to look at. For ratings, start with the state's official school report cards.</p>
+  </div>
+</section>
+
+<section class="section tool">
+  <div class="wrap two-col">
+    <div>
+      <h2>Check ratings at the official source</h2>
+      <p>South Carolina publishes a report card for every public school, with ratings, test results and more.</p>
+      <p><a class="btn btn-ghost" href="https://screportcards.ed.sc.gov/" target="_blank" rel="noopener">Open SC School Report Cards</a></p>
+      <p class="fine">School assignments are set by address and can change. Always confirm with the school district for any home you're considering.</p>
+    </div>
+    <form action="/thank-you/" class="lead-form" method="POST" name="school-search" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="school-search">
+      <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <label>Schools or district you're interested in<input name="schools"></label>
+      <label>Grade levels<input name="grades"></label>
+      <label>Price range (optional)<input name="price"></label>
+      <div class="row"><label>Name<input name="name" required></label><label>Email<input name="email" type="email" required></label></div>
+      <button class="btn" type="submit">Send to Rupesh</button>
+    </form>
+  </div>
+</section>
+
+<section class="section tool-faq">
+  <div class="wrap">
+    <h2>Which school district serves Boiling Springs?</h2><p>Spartanburg County School District 2. School assignments are set by address, so confirm with the district for any specific home.</p>
+<h2>Can I search homes by school?</h2><p>Assignments follow address lines that don't match town names, so it's easy to get wrong. Tell me the schools and I'll match homes to those addresses.</p>
+<h2>Moving from out of town?</h2><p>I'll check school assignments, commutes and neighborhoods for you before you visit. See the <a href="/relocation/">relocation guide</a>.</p>
+  </div>
+</section>
+{% endraw %}
+{% include "tool-more.njk" %}
+{% include "related.njk" %}

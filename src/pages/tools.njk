@@ -1,12 +1,12 @@
 ---
 layout: "base.njk"
 permalink: "/tools/"
-metaTitle: "Seller and Buyer Tools | Net Proceeds and Payment Calculators | Spartanburg SC"
-metaDescription: "Estimate seller net proceeds with South Carolina closing costs, calculate a monthly payment, plan home prep, and find landmarks near Upstate towns."
-bodyClass: ""
+metaTitle: "Free Home Seller and Buyer Tools | Spartanburg and Upstate SC"
+metaDescription: "Free tools for Upstate SC sellers and buyers: net proceeds and payment calculators, property alerts, neighborhood comparisons, school search and more."
+bodyClass: "tool-page"
 ---
 {% raw %}
-    <section class="page-head">
+<section class="page-head">
   <div class="wrap">
     <p class="eyebrow">Tools</p>
     <h1>What can I figure out on my own before I sell or buy in the Upstate?</h1>
@@ -14,143 +14,27 @@ bodyClass: ""
   <img src="/assets/img/rupesh-patel-avatar.jpg" alt="Rupesh Patel" width="48" height="48" loading="eager">
   <div>
     <p class="byline-name">Rupesh Patel</p>
-    <p class="byline-meta">REALTOR® | eXp Realty · 17+ years in the Upstate · 6-time eXp ICON Agent · Updated November 2026 · <a href="/about/">Bio</a></p>
+    <p class="byline-meta">REALTOR® | eXp Realty · 17+ years in the Upstate · 6-time eXp ICON Agent · Updated December 2026 · <a href="/about/">Bio</a></p>
   </div>
 </div>
-
-    <p class="answer">Run the numbers without giving your email. Each tool gives you an estimate, and each one ends with a way to get a real answer for your house.</p>
-    <nav class="tool-nav" aria-label="Tools">
-      <a href="#net-proceeds">Seller Net Proceeds</a><a href="#prep">Prep Planner</a><a href="#payment">Payment and Affordability</a><a href="#matcher">Neighborhood Matcher</a><a href="#schools">School Search</a><a href="#landmarks">Community Landmarks</a>
-    </nav>
+    <p class="answer">Quite a bit. Run the numbers, compare towns and check a home's light without giving your email. Each tool ends with a way to get a real answer for your house from me.</p>
   </div>
 </section>
 
-<section class="section tool" id="net-proceeds">
-  <div class="wrap two-col">
-    <div>
-      <h2>How much will I walk away with when I sell?</h2>
-      <p>Enter your expected sale price and payoff. South Carolina's deed recording fee ($1.85 per $500 of the sale price) is calculated for you.</p>
-      <form class="calc" data-calc="net">
-        <label>Expected sale price ($)<input name="price" type="number" min="0" step="1000" value="300000"></label>
-        <label>Mortgage payoff ($)<input name="payoff" type="number" min="0" step="1000" value="0"></label>
-        <label>Agent compensation (% of price)<input name="comp" type="number" min="0" max="10" step="0.1" value="0"><small>Compensation is negotiated. Enter the rate you've agreed to.</small></label>
-        <label>Closing attorney ($)<input name="attorney" type="number" min="0" step="50" value="500"><small>Often about $400 to $600.</small></label>
-        <label>Credits to the buyer ($)<input name="credits" type="number" min="0" step="100" value="0"></label>
-        <label>Tax prorations, HOA or POA, payoff and wire fees ($)<input name="other" type="number" min="0" step="50" value="0"></label>
-      </form>
-    </div>
-    <div class="result-card" aria-live="polite">
-      <p class="card-head">Estimated net to you</p>
-      <p class="big" data-out="net-total">$0</p>
-      <dl class="breakdown">
-        <dt>SC deed recording fee</dt><dd data-out="net-deed">$0</dd>
-        <dt>Agent compensation</dt><dd data-out="net-comp">$0</dd>
-        <dt>Total costs</dt><dd data-out="net-costs">$0</dd>
-      </dl>
-      <p class="fine">Estimate only. Actual costs depend on your contract, loan payoff and closing statement. Your closing attorney provides final figures.</p>
-      <a class="btn" href="/home-value/">Get a real valuation for this address</a>
-    </div>
-  </div>
-</section>
-
-<section class="section tool alt" id="prep">
-  <div class="wrap two-col">
-    <div>
-      <h2>Which projects should I do before I list?</h2>
-      <p>Check the projects you're considering and enter a rough cost for each. You'll see your total, and I'll tell you which ones are worth it for your price range.</p>
-      <form class="calc" data-calc="prep">
-        <label class="check"><input type="checkbox" name="p-paint"> Interior paint <input name="c-paint" type="number" min="0" step="100" placeholder="Cost"></label>
-        <label class="check"><input type="checkbox" name="p-land"> Landscaping and curb appeal <input name="c-land" type="number" min="0" step="100" placeholder="Cost"></label>
-        <label class="check"><input type="checkbox" name="p-repair"> Repairs from a pre-listing inspection <input name="c-repair" type="number" min="0" step="100" placeholder="Cost"></label>
-        <label class="check"><input type="checkbox" name="p-floor"> Flooring <input name="c-floor" type="number" min="0" step="100" placeholder="Cost"></label>
-        <label class="check"><input type="checkbox" name="p-clean"> Deep clean and decluttering <input name="c-clean" type="number" min="0" step="50" placeholder="Cost"></label>
-      </form>
-    </div>
-    <div class="result-card" aria-live="polite">
-      <p class="card-head">Planned prep spend</p>
-      <p class="big" data-out="prep-total">$0</p>
-      <p class="fine">Whether a project pays you back depends on your home, your street and your price range. Ask before you spend.</p>
-      <a class="btn" href="/contact/">Ask Rupesh which projects are worth it</a>
-    </div>
-  </div>
-</section>
-
-<section class="section tool" id="payment">
-  <div class="wrap two-col">
-    <div>
-      <h2>What would my monthly payment be?</h2>
-      <form class="calc" data-calc="payment">
-        <label>Home price ($)<input name="price" type="number" min="0" step="1000" value="300000"></label>
-        <label>Down payment (%)<input name="down" type="number" min="0" max="100" step="0.5" value="10"></label>
-        <label>Interest rate (%)<input name="rate" type="number" min="0" max="20" step="0.125" value=""><small>Enter the rate from your lender's quote.</small></label>
-        <label>Loan term (years)<select name="term"><option value="30">30</option><option value="20">20</option><option value="15">15</option></select></label>
-        <label>Annual property tax ($)<input name="tax" type="number" min="0" step="50" value="0"><small>Check the county's records for the home you're considering.</small></label>
-        <label>Annual homeowners insurance ($)<input name="ins" type="number" min="0" step="50" value="0"></label>
-        <label>Monthly HOA ($)<input name="hoa" type="number" min="0" step="10" value="0"></label>
-      </form>
-    </div>
-    <div class="result-card" aria-live="polite">
-      <p class="card-head">Estimated monthly payment</p>
-      <p class="big" data-out="pay-total">$0</p>
-      <dl class="breakdown">
-        <dt>Principal and interest</dt><dd data-out="pay-pi">$0</dd>
-        <dt>Taxes, insurance and HOA</dt><dd data-out="pay-tih">$0</dd>
-        <dt>Loan amount</dt><dd data-out="pay-loan">$0</dd>
-      </dl>
-      <p class="fine">Estimate only, not a loan offer. Mortgage insurance and other costs may apply. A licensed lender provides your actual terms.</p>
-    </div>
-  </div>
-</section>
-
-<section class="section tool alt" id="matcher">
-  <div class="wrap two-col">
-    <div>
-      <h2>Which Upstate town fits what I want?</h2>
-      <p>Answer six questions and I'll reply personally with the towns I'd look at first and the honest tradeoffs.</p>
-    </div>
-    <form action='/thank-you/' class='lead-form' method='POST' name='neighborhood-match' data-netlify="true" netlify-honeypot="bot-field">
-      <input type="hidden" name="form-name" value="neighborhood-match">
-      <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-      <label>Where do you commute to?<input name="commute"></label>
-      <label>Price range<select name="price"><option>Under $250K</option><option>$250K to $350K</option><option>$350K to $500K</option><option>$500K+</option></select></label>
-      <label>Lot size<select name="lot"><option>Small yard is fine</option><option>A good-sized yard</option><option>An acre or more</option></select></label>
-      <label>Setting<select name="setting"><option>In town</option><option>Suburban</option><option>Rural</option></select></label>
-      <label>New or established?<select name="age"><option>New construction</option><option>Established home</option><option>Either</option></select></label>
-      <label>Anything else that matters to you?<textarea name="priorities" rows="2"></textarea></label>
-      <div class="row"><label>Name<input name="name" required></label><label>Email<input name="email" type="email" required></label></div>
-      <button class="btn" type="submit">Send my answers</button>
-    </form>
-  </div>
-</section>
-
-<section class="section tool" id="schools">
-  <div class="wrap two-col">
-    <div>
-      <h2>Looking for specific schools?</h2>
-      <p>Tell me the schools, district or grade levels you care about. I'll reply with homes and areas to look at and point you to official school sources.</p>
-    </div>
-    <form action='/thank-you/' class='lead-form' method='POST' name='school-search' data-netlify="true" netlify-honeypot="bot-field">
-      <input type="hidden" name="form-name" value="school-search">
-      <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-      <label>Schools or district you're interested in<input name="schools"></label>
-      <label>Grade levels<input name="grades"></label>
-      <div class="row"><label>Name<input name="name" required></label><label>Email<input name="email" type="email" required></label></div>
-      <button class="btn" type="submit">Send to Rupesh</button>
-    </form>
-  </div>
-</section>
-
-<section class="section tool alt" id="landmarks">
+<section class="section tool-hub" id="sell">
   <div class="wrap">
-    <h2>What's near a town I'm considering?</h2>
-    <p>Pick a town and a category to open the results in Google Maps.</p>
-    <form class="calc inline" data-calc="landmarks">
-      <label>Town<select name="town"><option>Spartanburg</option><option>Boiling Springs</option><option>Inman</option><option>Moore</option><option>Greenville</option><option>Duncan</option><option>Roebuck</option></select></label>
-      <label>Category<select name="cat"><option>parks</option><option>grocery stores</option><option>hospitals</option><option>pharmacies</option><option>restaurants</option><option>places of worship</option><option>gyms</option></select></label>
-      <a class="btn" data-out="landmarks-link" href="#" target="_blank" rel="noopener">Open in Google Maps</a>
-    </form>
+    <h2>Selling a home</h2>
+    <div class="tool-grid"><a class="tool-card" href="/home-value/"><svg class="tool-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg><span class="tool-name">Home Value Review</span><span class="tool-desc">A real price from recent sales near you, not an online estimate.</span><span class="tool-go">Open tool <span aria-hidden="true">→</span></span></a><a class="tool-card" href="/tools/net-proceeds/"><svg class="tool-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="1.5"/><circle cx="12" cy="12" r="2.6"/><path d="M6.5 9.5v5M17.5 9.5v5"/></svg><span class="tool-name">Net Proceeds Calculator</span><span class="tool-desc">See what you'd walk away with after South Carolina closing costs.</span><span class="tool-go">Open tool <span aria-hidden="true">→</span></span></a><a class="tool-card" href="/tools/prep-planner/"><svg class="tool-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M6.5 20V9.5l5.5-4.5 5.5 4.5V20"/><path d="M14.5 4.5l3-1.5 2 2-1.5 3"/></svg><span class="tool-name">Pre-Listing Prep Planner</span><span class="tool-desc">Total up projects before you spend, then ask which ones pay you back.</span><span class="tool-go">Open tool <span aria-hidden="true">→</span></span></a><a class="tool-card" href="/tools/virtual-staging/"><svg class="tool-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17v-4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M3 17h18v2H3z"/><path d="M7 11V8.5A1.5 1.5 0 0 1 8.5 7h7A1.5 1.5 0 0 1 17 8.5V11"/></svg><span class="tool-name">Virtual Staging</span><span class="tool-desc">Drag the slider to see how presentation changes a room.</span><span class="tool-go">Open tool <span aria-hidden="true">→</span></span></a></div>
   </div>
 </section>
-
-  {% endraw %}
+<section class="section tool-hub alt" id="buy">
+  <div class="wrap">
+    <h2>Buying or moving to the Upstate</h2>
+    <div class="tool-grid"><a class="tool-card" href="/tools/payment-calculator/"><svg class="tool-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M8 18h8"/></svg><span class="tool-name">Payment Calculator</span><span class="tool-desc">Estimate a monthly payment with taxes, insurance and HOA.</span><span class="tool-go">Open tool <span aria-hidden="true">→</span></span></a><a class="tool-card" href="/tools/property-alerts/"><svg class="tool-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg><span class="tool-name">Property Alerts</span><span class="tool-desc">Get new listings that match what you want, by email.</span><span class="tool-go">Open tool <span aria-hidden="true">→</span></span></a><a class="tool-card" href="/tools/compare-neighborhoods/"><svg class="tool-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="7.5" height="14" rx="1"/><rect x="13.5" y="5" width="7.5" height="14" rx="1"/><path d="M5.5 9h2.5M5.5 12h2.5M16 9h2.5M16 12h2.5"/></svg><span class="tool-name">Compare Neighborhoods</span><span class="tool-desc">Put two Upstate towns side by side.</span><span class="tool-go">Open tool <span aria-hidden="true">→</span></span></a><a class="tool-card" href="/tools/neighborhood-matcher/"><svg class="tool-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><path d="M9.5 10l1.8 1.8 3.4-3.4"/></svg><span class="tool-name">Neighborhood Matcher</span><span class="tool-desc">Answer six questions and get my short list of towns.</span><span class="tool-go">Open tool <span aria-hidden="true">→</span></span></a><a class="tool-card" href="/tools/school-search/"><svg class="tool-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c0 1.5 2.5 3 5.5 3s5.5-1.5 5.5-3V11"/><path d="M21.5 9v5"/></svg><span class="tool-name">School Search</span><span class="tool-desc">Tell me the schools you want and I'll match homes to them.</span><span class="tool-go">Open tool <span aria-hidden="true">→</span></span></a><a class="tool-card" href="/tools/landmarks/"><svg class="tool-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/></svg><span class="tool-name">Community Landmarks</span><span class="tool-desc">Parks, groceries and hospitals near any town.</span><span class="tool-go">Open tool <span aria-hidden="true">→</span></span></a><a class="tool-card" href="/tools/house-direction/"><svg class="tool-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg><span class="tool-name">House Direction Finder</span><span class="tool-desc">See what a home's orientation means for its light.</span><span class="tool-go">Open tool <span aria-hidden="true">→</span></span></a></div>
+  </div>
+</section>
+<script>
+(function(){var m={"#net-proceeds":"net-proceeds","#net":"net-proceeds","#prep":"prep-planner","#payment":"payment-calculator","#matcher":"neighborhood-matcher","#schools":"school-search","#landmarks":"landmarks"};var t=m[location.hash];if(t)location.replace("/tools/"+t+"/");})();
+</script>
+{% endraw %}
 {% include "related.njk" %}

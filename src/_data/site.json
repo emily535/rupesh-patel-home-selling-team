@@ -191,10 +191,6 @@
         {
           "label": "Evaluating a Cash Offer",
           "url": "/seller-situations/how-to-evaluate-a-cash-offer/"
-        },
-        {
-          "label": "Seller and Buyer Tools",
-          "url": "/tools/"
         }
       ]
     },
@@ -213,10 +209,35 @@
         {
           "label": "Land and Acreage",
           "url": "/seller-situations/land-acreage/"
+        }
+      ]
+    },
+    {
+      "heading": "Free Tools",
+      "links": [
+        {
+          "label": "Net Proceeds Calculator",
+          "url": "/tools/net-proceeds/"
         },
         {
           "label": "Payment Calculator",
-          "url": "/tools/#payment"
+          "url": "/tools/payment-calculator/"
+        },
+        {
+          "label": "Property Alerts",
+          "url": "/tools/property-alerts/"
+        },
+        {
+          "label": "Compare Neighborhoods",
+          "url": "/tools/compare-neighborhoods/"
+        },
+        {
+          "label": "House Direction Finder",
+          "url": "/tools/house-direction/"
+        },
+        {
+          "label": "All 11 tools",
+          "url": "/tools/"
         }
       ]
     },
@@ -284,6 +305,11 @@
       "label": "Search Homes",
       "url": "https://www.upstatepropertyfinder.com",
       "external": true
+    },
+    {
+      "label": "Tools",
+      "url": "/tools/",
+      "dropdown": true
     },
     {
       "label": "About Rupesh",

@@ -195,3 +195,66 @@
     }
   }
 })();
+
+// Tools: compare neighborhoods, house direction, virtual staging slider
+(function () {
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+
+  var cf = document.querySelector('form[data-calc="compare"]');
+  var cdata = document.getElementById("compare-data");
+  if (cf && cdata) {
+    var D = JSON.parse(cdata.textContent);
+    var table = document.querySelector('[data-out="compare-table"]');
+    var fill = document.querySelector('[data-fill="compare-towns"]');
+    var draw = function () {
+      var a = cf.elements.a.value, b = cf.elements.b.value;
+      var A = D.towns[a], B = D.towns[b];
+      var h = '<thead><tr><th scope="col"><span class="sr">Category</span></th><th scope="col"><a href="' + A.url + '">' + esc(a) + '</a></th><th scope="col"><a href="' + B.url + '">' + esc(b) + '</a></th></tr></thead><tbody>';
+      D.rows.forEach(function (r) {
+        h += '<tr><th scope="row">' + esc(r[1]) + '</th><td data-label="' + esc(a) + '">' + esc(A[r[0]]) + '</td><td data-label="' + esc(b) + '">' + esc(B[r[0]]) + '</td></tr>';
+      });
+      table.innerHTML = h + "</tbody>";
+      if (fill && !fill.dataset.touched) fill.value = a + " and " + b;
+    };
+    if (fill) fill.addEventListener("input", function () { fill.dataset.touched = "1"; });
+    cf.addEventListener("change", draw);
+    cf.addEventListener("submit", function (e) { e.preventDefault(); });
+    draw();
+  }
+
+  var DIR = {
+    N: ["North-facing home", "The front stays in shade most of the day. Front rooms get soft, even light.", "The backyard faces south and gets sun most of the day, good for gardens and a pool.", "Front rooms stay cooler in summer. The front walk and driveway can hold frost longer on winter mornings.", "Look at the backyard at midday. Is there shade where you'll want it?"],
+    NE: ["Northeast-facing home", "Gentle morning sun on the front, then shade by midday.", "The back gets afternoon and evening sun.", "A comfortable front in summer. A rear deck or patio can get warm late in the day.", "Check the back rooms in late afternoon for glare and heat."],
+    E: ["East-facing home", "Bright morning sun on the front, shade in the afternoon.", "The backyard gets the afternoon and evening sun.", "Front rooms warm up early and cool off later in the day. A back deck can be hot on summer afternoons.", "Visit in the afternoon to feel the back of the house at its warmest."],
+    SE: ["Southeast-facing home", "Morning and midday sun on the front.", "The back gets late-day sun and shade around midday.", "Bright, warm front rooms through the morning. A good balance for many buyers.", "Check how much the front rooms heat up by early afternoon in summer."],
+    S: ["South-facing home", "Sun on the front for most of the day. Front rooms are bright year-round.", "The backyard is shadier, since the house blocks the midday sun.", "Winter sun warms the front of the home. The driveway clears frost faster. Overhangs and trees help in summer.", "Look at the front windows and roof overhang. Do they keep the summer sun in check?"],
+    SW: ["Southwest-facing home", "Midday and strong afternoon sun on the front.", "The back gets morning sun and afternoon shade.", "Front rooms can run warm on summer afternoons. Shade trees and window coverings matter.", "Visit in late afternoon and feel the front rooms."],
+    W: ["West-facing home", "Afternoon and evening sun on the front, shade in the morning.", "The backyard gets morning sun and evening shade, great for evenings outside.", "West windows take the strongest summer heat, which can raise cooling costs.", "Check the front rooms around 5 p.m. in summer, and look at the windows."],
+    NW: ["Northwest-facing home", "Late-afternoon and evening sun on the front.", "The back gets morning and midday sun.", "A mostly mild front, with some warm summer evenings.", "Check whether trees shade the front from the evening sun."]
+  };
+  var btns = document.querySelectorAll(".dir-btn");
+  if (btns.length) {
+    var set = function (k) {
+      var d = DIR[k]; if (!d) return;
+      btns.forEach(function (b) { var on = b.dataset.dir === k; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+      ["dir-title", "dir-front", "dir-back", "dir-energy", "dir-check"].forEach(function (key, i) {
+        var el = document.querySelector('[data-out="' + key + '"]'); if (el) el.textContent = d[i];
+      });
+    };
+    btns.forEach(function (b) { b.addEventListener("click", function () { set(b.dataset.dir); }); });
+    set("S");
+  }
+  var dm = document.querySelector('form[data-calc="dirmap"]');
+  if (dm) {
+    var link = document.querySelector('[data-out="dir-map"]');
+    var upd = function () { var v = dm.elements.addr.value.trim(); link.href = v ? "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(v) : "https://www.google.com/maps"; };
+    dm.addEventListener("input", upd);
+    dm.addEventListener("submit", function (e) { e.preventDefault(); upd(); window.open(link.href, "_blank", "noopener"); });
+  }
+
+  document.querySelectorAll(".stage-compare").forEach(function (box) {
+    var r = box.querySelector(".stage-range");
+    var go = function () { box.style.setProperty("--pos", r.value + "%"); };
+    r.addEventListener("input", go); go();
+  });
+})();

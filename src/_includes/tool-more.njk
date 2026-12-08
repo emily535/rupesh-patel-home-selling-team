@@ -1,0 +1,12 @@
+<section class="section tool-more" aria-labelledby="more-tools-h">
+  <div class="wrap">
+    <p class="eyebrow">Free tools</p>
+    <h2 id="more-tools-h">More tools for Upstate sellers and buyers</h2>
+    <div class="tool-grid compact">
+      {%- for g in tools.groups %}{% for t in g.items %}{% if t.url != page.url %}
+      <a class="tool-card" href="{{ t.url }}"><svg class="tool-ico" viewBox="0 0 24 24" aria-hidden="true">{{ t.svg | safe }}</svg><span class="tool-name">{{ t.name }}</span><span class="tool-desc">{{ t.desc }}</span></a>
+      {%- endif %}{% endfor %}{% endfor %}
+    </div>
+    <p class="tool-more-all"><a href="/tools/">See all tools <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>

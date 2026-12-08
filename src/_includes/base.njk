@@ -47,7 +47,13 @@
       </a>
       <div class="header-right">
         <nav class="primary-nav" aria-label="Primary">
-          {% for item in site.primaryNav %}<a href="{{ item.url }}"{% if item.external %} target="_blank" rel="noopener"{% endif %}{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}
+          {% for item in site.primaryNav %}{% if item.dropdown %}<div class="nav-drop">
+            <a class="nav-drop-top" href="{{ item.url }}" aria-haspopup="true"{% if page.url.startsWith('/tools/') %} aria-current="page"{% endif %}>{{ item.label }}<svg class="caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+            <div class="nav-drop-panel"><div class="nav-drop-inner">
+              {% for g in tools.groups %}<div class="nav-drop-col"><p class="nav-drop-head">{{ g.label }}</p>{% for t in g.items %}<a href="{{ t.url }}"{% if page.url == t.url %} aria-current="page"{% endif %}>{{ t.name }}</a>{% endfor %}</div>{% endfor %}
+              <a class="nav-drop-all" href="/tools/">See all free tools <span aria-hidden="true">→</span></a>
+            </div></div>
+          </div>{% else %}<a href="{{ item.url }}"{% if item.external %} target="_blank" rel="noopener"{% endif %}{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endif %}{% endfor %}
         </nav>
         <a class="btn btn-small header-call" href="tel:{{ site.phoneHref }}"><svg class="call-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" fill="currentColor"/></svg><span class="call-long">{{ site.phone }}</span><span class="call-short">Call</span></a>
         <button class="menu-toggle" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">

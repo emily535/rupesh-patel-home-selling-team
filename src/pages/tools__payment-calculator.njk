@@ -1,0 +1,58 @@
+---
+layout: "base.njk"
+permalink: "/tools/payment-calculator/"
+metaTitle: "Mortgage Payment Calculator | Spartanburg and Upstate SC Homes"
+metaDescription: "Estimate a monthly mortgage payment on a Spartanburg or Upstate SC home, with property tax, homeowners insurance and HOA included."
+bodyClass: "tool-page"
+---
+{% raw %}
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/tools/">Tools</a> · For Buyers and Movers</p>
+    <h1>What would my monthly payment be on an Upstate home?</h1>
+    <div class="byline">
+  <img src="/assets/img/rupesh-patel-avatar.jpg" alt="Rupesh Patel" width="48" height="48" loading="eager">
+  <div>
+    <p class="byline-name">Rupesh Patel</p>
+    <p class="byline-meta">REALTOR® | eXp Realty · 17+ years in the Upstate · 6-time eXp ICON Agent · Updated December 2026 · <a href="/about/">Bio</a></p>
+  </div>
+</div>
+    <p class="answer">Enter a home price, your down payment and the rate from your lender's quote. Add the property tax, insurance and any HOA to see the full monthly estimate, not just principal and interest.</p>
+  </div>
+</section>
+
+<section class="section tool">
+  <div class="wrap two-col">
+    <form class="calc" data-calc="payment">
+      <label>Home price ($)<input name="price" type="number" min="0" step="1000" value="300000"></label>
+      <label>Down payment (%)<input name="down" type="number" min="0" max="100" step="0.5" value="10"></label>
+      <label>Interest rate (%)<input name="rate" type="number" min="0" max="20" step="0.125" value=""><small>Enter the rate from your lender's quote.</small></label>
+      <label>Loan term (years)<select name="term"><option value="30">30</option><option value="20">20</option><option value="15">15</option></select></label>
+      <label>Annual property tax ($)<input name="tax" type="number" min="0" step="50" value="0"><small>Check the county's records for the home you're considering.</small></label>
+      <label>Annual homeowners insurance ($)<input name="ins" type="number" min="0" step="50" value="0"></label>
+      <label>Monthly HOA ($)<input name="hoa" type="number" min="0" step="10" value="0"></label>
+    </form>
+    <div class="result-card" aria-live="polite">
+      <p class="card-head">Estimated monthly payment</p>
+      <p class="big" data-out="pay-total">$0</p>
+      <dl class="breakdown">
+        <dt>Principal and interest</dt><dd data-out="pay-pi">$0</dd>
+        <dt>Taxes, insurance and HOA</dt><dd data-out="pay-tih">$0</dd>
+        <dt>Loan amount</dt><dd data-out="pay-loan">$0</dd>
+      </dl>
+      <p class="fine">Estimate only, not a loan offer. Mortgage insurance and other costs may apply. A licensed lender provides your actual terms.</p>
+      <a class="btn" href="/tools/property-alerts/">Get new listings in this range</a>
+    </div>
+  </div>
+</section>
+
+<section class="section tool-faq">
+  <div class="wrap">
+    <h2>Will my property tax change when I buy?</h2><p>In South Carolina, a home that's your legal residence is assessed at 4% of fair market value instead of 6%. Apply with the county after you buy, with proof of residency like a South Carolina driver's license or voter registration. It's one of the most valuable things a new owner can do.</p>
+<h2>Where do I get a real interest rate?</h2><p>From a licensed lender's quote. Rates depend on your credit, loan type and down payment, so the calculator leaves that field for you to fill in.</p>
+<h2>What else should I budget for?</h2><p>Closing costs, moving, utilities and any mortgage insurance if you put down less than 20%. When you're ready to look, <a href="https://www.upstatepropertyfinder.com" target="_blank" rel="noopener">search homes for sale</a> or <a href="/tools/property-alerts/">set up property alerts</a>.</p>
+  </div>
+</section>
+{% endraw %}
+{% include "tool-more.njk" %}
+{% include "related.njk" %}
