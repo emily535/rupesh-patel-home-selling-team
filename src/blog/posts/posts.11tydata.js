@@ -3,6 +3,7 @@ export default {
   permalink: (data) => (data.draft ? false : `/blog/${data.page.fileSlug}/`),
   eleventyExcludeFromCollections: false,
   eleventyComputed: {
+    ogImage: (d) => d.ogImage || (d.image ? d.image.replace("/assets/img/", "") : undefined),
     metaTitle: (d) => (d.seo && d.seo.metaTitle) || `${d.title} | Rupesh Patel`,
     metaDescription: (d) => (d.seo && d.seo.metaDescription) || d.answer || d.description,
     headExtra: (d) => {
@@ -11,8 +12,10 @@ export default {
         "@context": "https://schema.org", "@type": "BlogPosting",
         headline: d.title, description: d.answer || d.description || "",
         datePublished: new Date(d.page.date).toISOString().slice(0, 10),
-        author: { "@type": "Person", name: "Rupesh Patel", url: "https://rupeshpatelhomesellingteam.com/about/" },
-        publisher: { "@type": "RealEstateAgent", name: "Rupesh Patel Home Selling Team | eXp Realty" },
+        author: { "@id": "https://rupeshpatelhomesellingteam.com/#rupesh" },
+        publisher: { "@id": "https://rupeshpatelhomesellingteam.com/#agent" },
+        isPartOf: { "@id": "https://rupeshpatelhomesellingteam.com/#website" },
+        dateModified: new Date(d.updated || d.page.date).toISOString().slice(0, 10),
         mainEntityOfPage: url
       };
       if (d.image) j.image = "https://rupeshpatelhomesellingteam.com" + d.image;

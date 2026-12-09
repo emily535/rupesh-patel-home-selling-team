@@ -339,5 +339,9 @@
       "label": "About Rupesh",
       "url": "/about/"
     }
-  ]
+  ],
+  "responseTimeTODO": "Emily to fill: the response window Rupesh commits to (for example, by the end of the next business day). Not shown on the site until filled in and added to /thank-you/.",
+  "sameAs": [],
+  "sameAsTODO": "Emily to supply confirmed profile URLs (Google Business Profile Maps link, Zillow, Realtor.com, Facebook, LinkedIn, YouTube, Instagram). Add each to sameAs; it feeds the Person and RealEstateAgent schema on every page.",
+  "description": "Spartanburg SC Realtor Rupesh Patel leads a listing-focused home selling team with eXp Realty, serving Spartanburg County, Greenville and the Upstate for 17+ years."
 }
