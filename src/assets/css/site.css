@@ -890,3 +890,5 @@ body.site .btn-ghost:hover { background: var(--gold); color: #fff; }
 @media (max-width: 640px) { .compare-table tbody th { width: auto; padding: 10px 16px 6px; } }
 .stage-tag-example { top: auto; bottom: 14px; right: 14px; background: rgba(178,140,91,.92); color: #fff; }
 .see-also { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--line); font-size: .95rem; color: var(--muted); }
+body.site .prose h2.plain + p { background: none; border: 0; padding: 0; }
+body.site .prose h2.plain + p::before { content: none; }
