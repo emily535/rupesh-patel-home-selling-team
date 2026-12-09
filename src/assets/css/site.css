@@ -947,3 +947,6 @@ body.site .lead-form select:invalid { color: #6f6a60; }
   body.site .menu-grid { gap: 0; }
 }
 .quote-slide.is-active { animation: none; } .quote-slide.is-active blockquote { animation: fadein .6s ease; }
+/* Ghost buttons on the navy page-head band (relocation hero call button) */
+body.site:not(.home) .page-head .btn-ghost { color: var(--gold-hi); border-color: var(--gold); background: transparent; }
+body.site:not(.home) .page-head .btn-ghost:hover { background: var(--gold); color: #fff; }
