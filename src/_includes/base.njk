@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {%- set pageTitle = metaTitle or title %}
   <title>{{ pageTitle }}</title>
-  <meta name="description" content="{{ metaDescription or description }}">
-  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta name="description" content="{{ (metaDescription or description) | attr | safe }}">
+  {% if not page.url.endsWith(".html") %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">{% endif %}
   {% if site.staging %}<meta name="robots" content="noindex, nofollow">{% elif robots %}<meta name="robots" content="{{ robots }}">{% endif %}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{{ site.shortName }}">
-  <meta property="og:title" content="{{ pageTitle }}">
-  <meta property="og:description" content="{{ metaDescription or description }}">
+  <meta property="og:title" content="{{ pageTitle | attr | safe }}">
+  <meta property="og:description" content="{{ (metaDescription or description) | attr | safe }}">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
   <meta property="og:image" content="{{ site.url }}/assets/img/{{ ogImage or 'og-default.jpg' }}">
   <link rel="icon" type="image/png" href="/assets/img/favicon.png">
@@ -153,6 +153,7 @@
   </footer>
   <nav class="mobile-cta" aria-label="Quick actions">
     <a class="mcta-call" href="tel:{{ site.phoneHref }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>Call Rupesh</a>
+    <a class="mcta-text" href="sms:{{ site.phoneHref }}">Text</a>
     <a class="mcta-value" href="/home-value/#valuation">Free Home Value</a>
   </nav>
   <script src="/assets/js/site.js" defer></script>

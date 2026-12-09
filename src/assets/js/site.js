@@ -4,6 +4,7 @@
   if (toggle && menu) {
     var setOpen = function (open) {
       menu.hidden = !open;
+      document.body.classList.toggle("menu-open", open);
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
       toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
     };
@@ -280,4 +281,54 @@
     var go = function () { box.style.setProperty("--pos", r.value + "%"); };
     r.addEventListener("input", go); go();
   });
+})();
+
+// P6 P7: staging slider value text, Tools dropdown keyboard behavior
+(function () {
+  document.querySelectorAll(".stage-range").forEach(function (r) {
+    var upd = function () { r.setAttribute("aria-valuetext", r.value + "% before, " + (100 - r.value) + "% after"); };
+    r.addEventListener("input", upd); upd();
+  });
+  document.querySelectorAll(".nav-drop").forEach(function (d) {
+    var top = d.querySelector(".nav-drop-top");
+    if (!top) return;
+    top.setAttribute("aria-expanded", "false");
+    var set = function (v) { top.setAttribute("aria-expanded", v ? "true" : "false"); d.classList.toggle("closed", !v); };
+    d.addEventListener("mouseenter", function () { set(true); });
+    d.addEventListener("mouseleave", function () { set(false); d.classList.remove("closed"); });
+    d.addEventListener("focusin", function () { if (!d.classList.contains("closed")) set(true); });
+    d.addEventListener("focusout", function (e) { if (!d.contains(e.relatedTarget)) { set(false); d.classList.remove("closed"); } });
+    d.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { set(false); top.focus(); }
+    });
+  });
+})();
+
+// P9: collapse mobile menu groups into accordions under 760px
+(function () {
+  if (!window.matchMedia("(max-width: 760px)").matches) return;
+  document.querySelectorAll(".site-menu .menu-group").forEach(function (g, i) {
+    var head = g.querySelector(".menu-head");
+    if (!head) return;
+    var btn = document.createElement("button");
+    btn.type = "button"; btn.className = head.className; btn.textContent = head.textContent;
+    head.replaceWith(btn);
+    g.classList.add("acc");
+    var open = i === 0;
+    var set = function (v) { g.classList.toggle("open", v); btn.setAttribute("aria-expanded", v ? "true" : "false"); };
+    set(open);
+    btn.addEventListener("click", function () { set(!g.classList.contains("open")); });
+  });
+})();
+// P15: the same town can't be picked twice in Compare Neighborhoods
+(function () {
+  var f = document.querySelector('form[data-calc="compare"]');
+  if (!f) return;
+  var a = f.elements.a, b = f.elements.b;
+  var sync = function () {
+    [].forEach.call(b.options, function (o) { o.disabled = o.value === a.value; });
+    [].forEach.call(a.options, function (o) { o.disabled = o.value === b.value; });
+    if (a.value === b.value) { var alt = [].filter.call(b.options, function (o) { return !o.disabled; })[0]; if (alt) { b.value = alt.value; b.dispatchEvent(new Event("change", { bubbles: true })); } }
+  };
+  a.addEventListener("change", sync); b.addEventListener("change", sync); sync();
 })();

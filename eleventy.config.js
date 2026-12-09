@@ -61,6 +61,8 @@ export default function (eleventyConfig) {
   );
   eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString().slice(0, 10));
   eleventyConfig.addFilter("json", (v) => JSON.stringify(v));
+  // H7: escape attribute values without turning apostrophes into &#39;
+  eleventyConfig.addFilter("attr", (v) => String(v == null ? "" : v).replace(/&(?!(amp|quot|lt|gt);)/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;"));
 
   return {
     dir: { input: "src", includes: "_includes", data: "_data", output: "_site" },

@@ -66,8 +66,8 @@ faqList:
       </form>
       <p class="hx-call">Or call me directly <a class="hx-phone" href="tel:{{ site.phoneHref }}">{{ site.phone }}</a></p>
     </div>
-    <ul class="hx-words" aria-label="Experience, integrity, results">
-      <li>Experience</li><li>Integrity</li><li>Results</li>
+    <ul class="hx-words" aria-label="17+ years, listing-focused, Spartanburg County">
+      <li>17+ years</li><li>Listing-focused</li><li>Spartanburg County</li>
     </ul>
   </div>
 </section>
@@ -81,7 +81,7 @@ faqList:
       <li>{{ icon.star | safe }}<strong>4.9</strong><span>181 reviews<br>on Google</span></li>
       <li>{{ icon.award | safe }}<strong>6-Time</strong><span>eXp ICON<br>Agent</span></li>
     </ul>
-    <p class="hx-script">A stronger Upstate, together.</p>
+    <p class="hx-proof-note">{{ site.mlsClosingsTotal }} MLS closings since July 2009</p>
   </div>
 </section>
 
@@ -114,7 +114,6 @@ faqList:
       <h2 class="hx-h2 light fx">Local experience across the Upstate.</h2>
       <p class="fx">{{ site.mlsClosingsTotal }} MLS closings since July 2009, most of them right here in Spartanburg County. Moving here from out of town? <a href="/relocation/">Start with the relocation guide</a>.</p>
     </div>
-    <ul class="hx-words light fx" aria-label="Discover, belong, live Upstate"><li>Discover</li><li>Belong</li><li>Live Upstate</li></ul>
     <ul class="hx-towns">
       {% for a in areasList %}<li class="fx" style="--d:{{ loop.index0 * 0.06 }}s"><a href="{{ a.u }}"><span class="hx-town">{{ icon.pin | safe }}{{ a.t }}</span><span class="hx-count"><strong>{{ a.c }}</strong> MLS closings</span><span class="hx-row-arrow" aria-hidden="true">→</span></a></li>{% endfor %}
       <li class="fx" style="--d:.3s"><a href="/areas/"><span class="hx-town">All areas I serve</span><span class="hx-count">20 towns and counties</span><span class="hx-row-arrow" aria-hidden="true">→</span></a></li>
@@ -125,7 +124,7 @@ faqList:
 <section class="hx-how">
   <div class="wrap hx-how-grid">
     <div class="hx-how-copy">
-      <p class="hx-eyebrow fx">How I sell · Strong strategy. Real results.</p>
+      <p class="hx-eyebrow fx">How I sell · Price, prepare, negotiate</p>
       <h2 class="hx-h2 fx">A clear plan. Direct answers.</h2>
       <ol class="hx-steps">
         <li class="fx"><span class="hx-num">1</span><div><h3>Price from real local sales</h3><p>You'll see the homes that sold near you, what they sold for and why, and where yours fits. Not an online estimate.</p></div></li>
@@ -136,7 +135,7 @@ faqList:
     </div>
     <figure class="hx-how-photo fx" style="--d:.1s">
       <img src="/assets/img/rupesh-patel-desk.jpg" alt="Rupesh Patel reviewing a seller's plan at his desk" width="1000" height="1000" loading="lazy">
-      <figcaption>Small steps. A bigger result.</figcaption>
+      <figcaption>I show you the comps behind every price.</figcaption>
     </figure>
   </div>
 </section>
@@ -199,6 +198,5 @@ faqList:
       <a class="hx-btn" href="/home-value/">Get my home value</a>
       <a class="hx-btn hx-btn-ghost" href="tel:{{ site.phoneHref }}">Call {{ site.phone }}</a>
     </div>
-    <p class="hx-script center">More than real estate.</p>
   </div>
 </section>
