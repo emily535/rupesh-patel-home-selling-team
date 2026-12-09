@@ -216,8 +216,20 @@
       "heading": "Free Tools",
       "links": [
         {
+          "label": "Home Value Review",
+          "url": "/home-value/"
+        },
+        {
           "label": "Net Proceeds Calculator",
           "url": "/tools/net-proceeds/"
+        },
+        {
+          "label": "Pre-Listing Prep Planner",
+          "url": "/tools/prep-planner/"
+        },
+        {
+          "label": "Virtual Staging",
+          "url": "/tools/virtual-staging/"
         },
         {
           "label": "Payment Calculator",
@@ -232,11 +244,23 @@
           "url": "/tools/compare-neighborhoods/"
         },
         {
+          "label": "Neighborhood Matcher",
+          "url": "/tools/neighborhood-matcher/"
+        },
+        {
+          "label": "School Search",
+          "url": "/tools/school-search/"
+        },
+        {
+          "label": "Community Landmarks",
+          "url": "/tools/landmarks/"
+        },
+        {
           "label": "House Direction Finder",
           "url": "/tools/house-direction/"
         },
         {
-          "label": "All 11 tools",
+          "label": "See all tools",
           "url": "/tools/"
         }
       ]

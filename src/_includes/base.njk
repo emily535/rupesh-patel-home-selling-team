@@ -66,7 +66,7 @@
         {% for group in site.menu %}
         <div class="menu-group">
           <p class="menu-head">{{ group.heading }}</p>
-          {% for item in group.links %}<a href="{{ item.url }}"{% if item.external %} target="_blank" rel="noopener"{% endif %}{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}{% if item.external %} ↗{% endif %}</a>{% endfor %}
+          {% for item in group.links %}{% if item.url != "/blog/" or collections.posts.length >= 3 %}<a href="{{ item.url }}"{% if item.external %} target="_blank" rel="noopener"{% endif %}{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}{% if item.external %} ↗{% endif %}</a>{% endif %}{% endfor %}
         </div>
         {% endfor %}
       </div>
@@ -105,7 +105,7 @@
         <p class="footer-head">Company</p>
         <a href="/about/">About Rupesh</a>
         <a href="/reviews-results/">Reviews and Results</a>
-        <a href="/blog/">Blog</a>
+        {% if collections.posts.length >= 3 %}<a href="/blog/">Blog</a>{% endif %}
         <a href="/contact/">Contact</a>
       </div>
     </div>
