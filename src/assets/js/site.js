@@ -16,10 +16,23 @@
     if (!isFinite(n)) n = 0;
     return (n < 0 ? "-$" : "$") + Math.abs(Math.round(n)).toLocaleString("en-US");
   };
+  // Reads a number and clamps it to the input's own min and max (typed values ignore those attributes).
   var num = function (form, name) {
     var el = form.elements[name];
     var v = el ? parseFloat(el.value) : 0;
-    return isNaN(v) ? 0 : v;
+    if (isNaN(v)) return 0;
+    if (el && el.min !== "" && el.min !== undefined && v < parseFloat(el.min)) v = parseFloat(el.min);
+    if (el && el.max !== "" && el.max !== undefined && v > parseFloat(el.max)) v = parseFloat(el.max);
+    return v;
+  };
+  var blank = function (form, name) {
+    var el = form.elements[name];
+    return !el || el.value.trim() === "" || isNaN(parseFloat(el.value));
+  };
+  var note = function (key, html) {
+    var el = document.querySelector('[data-out="' + key + '"]');
+    if (!el) return;
+    if (html) { el.innerHTML = html; el.hidden = false; } else { el.innerHTML = ""; el.hidden = true; }
   };
   var out = function (key, val) {
     var el = document.querySelector('[data-out="' + key + '"]');
@@ -41,7 +54,9 @@
       out("net-deed", money(deed));
       out("net-comp", money(comp));
       out("net-costs", money(costs));
-      out("net-total", money(price - num(f, "payoff") - costs));
+      var net = price - num(f, "payoff") - costs;
+      out("net-total", money(net));
+      note("net-note", net < 0 && price > 0 ? 'If you owe more than the home would sell for, a short sale may be an option. I\'ve handled more than 100. <a href="/seller-situations/pre-foreclosure-short-sale/">How short sales work in South Carolina</a>.' : "");
     },
     prep: function (f) {
       var total = 0;
@@ -50,18 +65,26 @@
         if (box && box.checked) total += num(f, "c-" + k);
       });
       out("prep-total", money(total));
+      note("prep-note", total > 10000 ? 'That\'s a significant spend. Before you commit, <a href="/contact/">ask me which of these projects are likely to pay you back</a> in your price range.' : "");
     },
     payment: function (f) {
       var price = num(f, "price");
       var loan = price * (1 - num(f, "down") / 100);
+      var tih = num(f, "tax") / 12 + num(f, "ins") / 12 + num(f, "hoa");
+      out("pay-loan", money(loan));
+      out("pay-tih", money(tih));
+      var tot = document.querySelector('[data-out="pay-total"]');
+      if (tot) tot.classList.toggle("prompt", blank(f, "rate"));
+      if (blank(f, "rate")) {
+        out("pay-pi", "Enter a rate");
+        out("pay-total", "Enter a rate to see your payment");
+        return;
+      }
       var r = num(f, "rate") / 100 / 12;
       var n = num(f, "term") * 12;
       var pi = 0;
       if (loan > 0 && n > 0) pi = r > 0 ? loan * r / (1 - Math.pow(1 + r, -n)) : loan / n;
-      var tih = num(f, "tax") / 12 + num(f, "ins") / 12 + num(f, "hoa");
-      out("pay-loan", money(loan));
       out("pay-pi", money(pi));
-      out("pay-tih", money(tih));
       out("pay-total", money(pi + tih));
     },
     commute: function (f) {
