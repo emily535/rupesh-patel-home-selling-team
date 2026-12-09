@@ -56,7 +56,7 @@
       out("net-comp", money(comp));
       out("net-costs", money(costs));
       var net = price - num(f, "payoff") - costs;
-      out("net-total", money(net));
+      out("net-total", price > 0 ? money(net) : "Enter a sale price");
       note("net-note", net < 0 && price > 0 ? 'If you owe more than the home would sell for, a short sale may be an option. I\'ve handled more than 100. <a href="/seller-situations/pre-foreclosure-short-sale/">How short sales work in South Carolina</a>.' : "");
     },
     prep: function (f) {
