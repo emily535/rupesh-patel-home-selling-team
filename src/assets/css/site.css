@@ -952,3 +952,12 @@ body.site:not(.home) .page-head .btn-ghost { color: var(--gold-hi); border-color
 body.site:not(.home) .page-head .btn-ghost:hover { background: var(--gold); color: #fff; }
 @media (max-width: 760px) { body.site .mobile-cta { grid-template-columns: 1.15fr .6fr 1.35fr; gap: 6px; } body.site .mobile-cta a { white-space: nowrap; font-size: .75rem; letter-spacing: .06em; gap: 6px; padding: 0 6px; } }
 @media (max-width: 360px) { body.site .mobile-cta a { letter-spacing: .02em; } body.site .mobile-cta svg { display: none; } }
+
+/* Dec 10 (Rupesh): nothing hides behind the mobile bar */
+@media (max-width: 760px) {
+  html { scroll-padding-bottom: calc(100px + env(safe-area-inset-bottom)); }
+  body.site { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
+  body.site.menu-open .site-menu { max-height: calc(100dvh - var(--hdr-h, 70px)); overflow-y: auto; overscroll-behavior: contain; padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
+  body.site.typing .mobile-cta { transform: translateY(110%); }
+  body.site .mobile-cta { transition: transform .2s ease; }
+}

@@ -12,6 +12,19 @@
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
 
+# SellWithRupesh.com (and www) point at this site and forward to the main domain.
+[[redirects]]
+  from = "https://sellwithrupesh.com/*"
+  to = "https://rupeshpatelhomesellingteam.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.sellwithrupesh.com/*"
+  to = "https://rupeshpatelhomesellingteam.com/:splat"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/sell-with-rupesh"
   to = "/sell/"

@@ -332,3 +332,13 @@
   };
   a.addEventListener("change", sync); b.addEventListener("change", sync); sync();
 })();
+
+// Dec 10 (Rupesh): keep the mobile bar from covering the menu or form fields
+(function () {
+  var hdr = document.querySelector(".site-header");
+  var setH = function () { if (hdr) document.documentElement.style.setProperty("--hdr-h", Math.round(hdr.getBoundingClientRect().height) + "px"); };
+  setH(); window.addEventListener("resize", setH);
+  var isField = function (el) { return el && /^(INPUT|SELECT|TEXTAREA)$/.test(el.tagName) && el.type !== "checkbox" && el.type !== "radio" && el.type !== "range" && el.type !== "submit"; };
+  document.addEventListener("focusin", function (e) { if (isField(e.target) && !e.target.closest(".site-header")) document.body.classList.add("typing"); });
+  document.addEventListener("focusout", function () { setTimeout(function () { if (!isField(document.activeElement)) document.body.classList.remove("typing"); }, 50); });
+})();
