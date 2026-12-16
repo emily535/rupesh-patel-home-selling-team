@@ -961,3 +961,10 @@ body.site:not(.home) .page-head .btn-ghost:hover { background: var(--gold); colo
   body.site.typing .mobile-cta { transform: translateY(110%); }
   body.site .mobile-cta { transition: transform .2s ease; }
 }
+
+/* Tables inside blog posts (markdown tables) */
+.post-body table { width: 100%; border-collapse: collapse; background: var(--surface); margin: 1.25rem 0 1.5rem; font-size: 1rem; display: block; overflow-x: auto; }
+.post-body th, .post-body td { text-align: left; padding: .65rem .8rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.post-body th { font-weight: 700; background: rgba(178,140,91,.12); }
+.post-body tr:last-child td { border-bottom: 0; }
+@media (min-width: 761px) { .post-body table { display: table; } }
