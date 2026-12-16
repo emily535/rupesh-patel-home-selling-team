@@ -13,7 +13,7 @@
   <meta property="og:title" content="{{ pageTitle | attr | safe }}">
   <meta property="og:description" content="{{ (metaDescription or description) | attr | safe }}">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
-  <meta property="og:image" content="{{ site.url }}/assets/img/{{ ogImage or 'og-default.jpg' }}">
+  <meta property="og:image" content="{% if ogImage and ogImage[0] == '/' %}{{ site.url }}{{ ogImage }}{% else %}{{ site.url }}/assets/img/{{ ogImage or 'og-default.jpg' }}{% endif %}">
   <link rel="icon" type="image/png" href="/assets/img/favicon.png">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
   {% if heroImage %}<link rel="preload" as="image" type="image/webp" href="/assets/img/{{ heroImage.img }}.webp" media="(min-width: 901px)" fetchpriority="high"><link rel="preload" as="image" type="image/webp" href="/assets/img/{{ heroImage.img }}-sm.webp" media="(max-width: 900px)" fetchpriority="high">{% endif %}

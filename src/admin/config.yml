@@ -29,13 +29,14 @@ collections:
     fields:
       - { label: "Title (the question, word for word, e.g. 'How much does it cost to sell a house in Spartanburg County?')", name: "title", widget: "string" }
       - { label: "Publish date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "MMM D, YYYY", time_format: false }
+      - { label: "Last updated (optional. Set this when you refresh an older post so Google sees it's current)", name: "updated", widget: "datetime", format: "YYYY-MM-DD", date_format: "MMM D, YYYY", time_format: false, required: false }
       - { label: "Category", name: "category", widget: "select", options: ["Selling", "Seller Situations", "Upstate Areas", "Land", "Buying and Relocation"] }
       - { label: "Short answer (40 to 60 words. Answer the question directly. Shown in the gold box at the top.)", name: "answer", widget: "text" }
       - { label: "Card description (1 sentence for the blog page)", name: "description", widget: "string" }
-      - { label: "Featured image (optional, landscape)", name: "image", widget: "image", required: false }
+      - { label: "Featured image (optional, landscape. Also shows when the post is shared on Facebook or LinkedIn)", name: "image", widget: "image", required: false }
       - { label: "Image description (for accessibility and Google)", name: "imageAlt", widget: "string", required: false }
       - { label: "Body (use H2 headings written as questions; open each section with a 1 to 2 sentence answer)", name: "body", widget: "markdown" }
-      - label: "Google settings"
+      - label: "Google settings (search title and description)"
         name: "seo"
         widget: "object"
         collapsed: true
