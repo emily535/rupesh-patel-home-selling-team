@@ -8,8 +8,8 @@ backend:
   base_url: https://api.netlify.com
   site_domain: rupesh-patel-home-selling-team.netlify.app
 
-site_url: https://rupesh-patel-home-selling-team.netlify.app
-display_url: https://rupesh-patel-home-selling-team.netlify.app
+site_url: https://rupeshpatelhomesellingteam.com
+display_url: https://rupeshpatelhomesellingteam.com
 logo_url: /assets/img/logo-horizontal.png
 media_folder: "src/assets/uploads"
 public_folder: "/assets/uploads"
